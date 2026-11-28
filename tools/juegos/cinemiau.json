@@ -156,7 +156,7 @@
     ],
     "arte_etiqueta": "En cartelera",
     "arte_titulo": "Algunos estrenos que vas a descubrir",
-    "privacidad": "Cinemiau es gratis con anuncios de Google AdMob, que puedes quitar con una compra única. Lee la [política de privacidad]({privacidad}) y las [condiciones del servicio]({condiciones}).",
+    "privacidad": "Cinemiau es gratis con anuncios, que puedes quitar con una compra única. Lee la [política de privacidad]({privacidad}) y las [condiciones del servicio]({condiciones}).",
     "aviso": "Cinemiau es un juego independiente. Todas las ilustraciones son parodias originales con gatos; no están afiliadas ni respaldadas por ningún estudio, productor ni marca."
    },
    "en": {
@@ -177,7 +177,7 @@
     ],
     "arte_etiqueta": "Now showing",
     "arte_titulo": "A few premieres you will discover",
-    "privacidad": "Cinemiau is free with Google AdMob ads, which you can remove with a one-time purchase. Read the [privacy policy]({privacidad}) and the [terms of service]({condiciones}).",
+    "privacidad": "Cinemiau is free with ads, which you can remove with a one-time purchase. Read the [privacy policy]({privacidad}) and the [terms of service]({condiciones}).",
     "aviso": "Cinemiau is an independent game. All artwork is original cat-themed parody and is not affiliated with or endorsed by any studio, producer or brand."
    },
    "pt": {
@@ -198,7 +198,7 @@
     ],
     "arte_etiqueta": "Em cartaz",
     "arte_titulo": "Algumas estreias que você vai descobrir",
-    "privacidad": "O Cinemiau é grátis com anúncios do Google AdMob, que você pode remover com uma compra única. Leia a [política de privacidade]({privacidad}) e os [termos de serviço]({condiciones}).",
+    "privacidad": "O Cinemiau é grátis com anúncios, que você pode remover com uma compra única. Leia a [política de privacidade]({privacidad}) e os [termos de serviço]({condiciones}).",
     "aviso": "O Cinemiau é um jogo independente. Todas as ilustrações são paródias originais com gatos; não são afiliadas nem endossadas por nenhum estúdio, produtor ou marca."
    }
   },
