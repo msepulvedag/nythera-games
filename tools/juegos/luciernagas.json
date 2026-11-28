@@ -1,0 +1,260 @@
+{
+  "slug": "luciernagas",
+  "orden": 2,
+  "estado": "proximamente",
+  "rutas": {
+    "es": {
+      "juego": "/luciernagas/",
+      "privacidad": "/luciernagas/privacidad/",
+      "condiciones": "/luciernagas/condiciones/"
+    },
+    "en": {
+      "juego": "/luciernagas/en/",
+      "privacidad": "/luciernagas/privacy/",
+      "condiciones": "/luciernagas/terms/"
+    },
+    "pt": {
+      "juego": "/luciernagas/pt/",
+      "privacidad": "/luciernagas/privacidade/",
+      "condiciones": "/luciernagas/termos/"
+    }
+  },
+  "etiqueta": {
+    "es": "Luciérnagas",
+    "en": "Fireflies",
+    "pt": "Luciérnagas"
+  },
+  "pagina": {
+    "logo": {
+      "src": "/assets/img/luciernagas/logo.webp",
+      "ancho": 1300,
+      "alto": 535,
+      "alt": ""
+    },
+    "portada": {
+      "src": "/assets/img/luciernagas/portada.jpg",
+      "ancho": 1200,
+      "alto": 675,
+      "alt": ""
+    },
+    "abanico_portada": {
+      "es": [],
+      "en": [],
+      "pt": []
+    },
+    "abanico_inicio": {
+      "es": [],
+      "en": [],
+      "pt": []
+    },
+    "textos": {
+      "es": {
+        "titulo": "Luciérnagas: La última luz",
+        "titulo_pagina": "Luciérnagas: La última luz · Juego y soporte · Nythera Games",
+        "bajada": "Une todas las luciérnagas del tablero de un solo trazo.",
+        "descripcion": "Une todas las luciérnagas del tablero de un solo trazo. 100 niveles.",
+        "tarjeta": "Une todas las luciérnagas del tablero de un solo trazo.",
+        "boton": "Ver Luciérnagas",
+        "como_etiqueta": "",
+        "como_titulo": "Cómo se juega",
+        "galeria_titulo": "Así se ve",
+        "jugar_titulo": "Juega a tu ritmo",
+        "jugar": [
+          "100 niveles con dificultad creciente y un tutorial breve.",
+          "Sin temporizadores ni vidas. Rejuega niveles para mejorar tus estrellas.",
+          "Consigue tres estrellas al resolver sin reiniciar y gana pistas extra con tus rachas.",
+          "Ajusta los efectos, la música, la vibración y la narración.",
+          "Una historia narrada."
+        ],
+        "arte_etiqueta": "",
+        "arte_titulo": "",
+        "privacidad": "Gratis. Los anuncios empiezan en el nivel 21 y una compra única los elimina todos.",
+        "aviso": ""
+      },
+      "en": {
+        "titulo": "Fireflies: The Last Light",
+        "titulo_pagina": "Fireflies: The Last Light · Game and support · Nythera Games",
+        "bajada": "Connect every firefly on the board in one stroke.",
+        "descripcion": "Connect every firefly on the board in one stroke. 100 levels.",
+        "tarjeta": "Connect every firefly on the board in one stroke.",
+        "boton": "See Fireflies",
+        "como_etiqueta": "",
+        "como_titulo": "How it plays",
+        "galeria_titulo": "What it looks like",
+        "jugar_titulo": "Play at your own pace",
+        "jugar": [
+          "100 levels of growing difficulty and a short tutorial.",
+          "No timers or lives. Replay levels to improve your stars.",
+          "Earn three stars by solving without restarting and win extra hints with your streaks.",
+          "Adjust effects, music, vibration and narration.",
+          "A narrated story."
+        ],
+        "arte_etiqueta": "",
+        "arte_titulo": "",
+        "privacidad": "Free to play. Ads start at level 21, and a one-time purchase removes them all.",
+        "aviso": ""
+      },
+      "pt": {
+        "titulo": "Luciérnagas: La última luz",
+        "titulo_pagina": "Luciérnagas: La última luz · Jogo e suporte · Nythera Games",
+        "bajada": "Conecte todos os vaga-lumes do tabuleiro com um só traço.",
+        "descripcion": "Conecte todos os vaga-lumes do tabuleiro com um só traço. 100 níveis.",
+        "tarjeta": "Conecte todos os vaga-lumes do tabuleiro com um só traço.",
+        "boton": "Ver Luciérnagas",
+        "como_etiqueta": "",
+        "como_titulo": "Como se joga",
+        "galeria_titulo": "Assim é",
+        "jugar_titulo": "Jogue no seu ritmo",
+        "jugar": [
+          "100 níveis com dificuldade crescente e um tutorial breve.",
+          "Sem cronômetros nem vidas. Jogue os níveis novamente para melhorar suas estrelas.",
+          "Ganhe três estrelas ao resolver sem reiniciar e conquiste dicas extras com suas sequências.",
+          "Ajuste os efeitos, a música, a vibração e a narração.",
+          "Uma história narrada."
+        ],
+        "arte_etiqueta": "",
+        "arte_titulo": "",
+        "privacidad": "Grátis. Os anúncios começam no nível 21 e uma compra única remove todos eles.",
+        "aviso": ""
+      }
+    },
+    "pasos": {
+      "es": [
+        {
+          "titulo": "Une las luciérnagas",
+          "texto": "Dibuja una línea continua que conecte todas las luciérnagas del tablero sin levantar el dedo.",
+          "imagen": null
+        },
+        {
+          "titulo": "Pasa una sola vez",
+          "texto": "Traza el camino sin pasar dos veces por la misma casilla.",
+          "imagen": null
+        },
+        {
+          "titulo": "Usa una pista",
+          "texto": "Cada nivel ofrece un tablero distinto. Si te trabas, una pista marca el inicio y muestra un tramo del camino.",
+          "imagen": null
+        }
+      ],
+      "en": [
+        {
+          "titulo": "Connect the fireflies",
+          "texto": "Draw one continuous line through every firefly on the board without lifting your finger.",
+          "imagen": null
+        },
+        {
+          "titulo": "Visit each spot once",
+          "texto": "Draw your path without passing through the same spot twice.",
+          "imagen": null
+        },
+        {
+          "titulo": "Use a hint",
+          "texto": "Each level has a different board. If you get stuck, a hint marks the start and shows part of the path.",
+          "imagen": null
+        }
+      ],
+      "pt": [
+        {
+          "titulo": "Conecte os vaga-lumes",
+          "texto": "Desenhe uma linha contínua que passe por todos os vaga-lumes do tabuleiro sem levantar o dedo.",
+          "imagen": null
+        },
+        {
+          "titulo": "Passe uma única vez",
+          "texto": "Trace o caminho sem passar duas vezes pela mesma casa.",
+          "imagen": null
+        },
+        {
+          "titulo": "Use uma dica",
+          "texto": "Cada nível tem um tabuleiro diferente. Se travar, use uma dica para ver o início e um trecho do caminho.",
+          "imagen": null
+        }
+      ]
+    },
+    "galeria": {
+      "es": [
+        {
+          "src": "/assets/img/luciernagas/captura_01_es.png",
+          "ancho": 900,
+          "alto": 1600,
+          "alt": "Tablero con un trazo dorado que conecta las luciérnagas."
+        },
+        {
+          "src": "/assets/img/luciernagas/captura_02_es.png",
+          "ancho": 900,
+          "alto": 1600,
+          "alt": "Selector de niveles con estrellas y candados."
+        },
+        {
+          "src": "/assets/img/luciernagas/captura_04_es.png",
+          "ancho": 900,
+          "alto": 1600,
+          "alt": "Pista que resalta el punto de inicio y parte del camino en verde."
+        },
+        {
+          "src": "/assets/img/luciernagas/captura_05_es.png",
+          "ancho": 900,
+          "alto": 1600,
+          "alt": "Pantalla de nivel completado con tres estrellas."
+        }
+      ],
+      "en": [
+        {
+          "src": "/assets/img/luciernagas/captura_01_en.png",
+          "ancho": 900,
+          "alto": 1600,
+          "alt": "Puzzle board with a golden path connecting the fireflies."
+        },
+        {
+          "src": "/assets/img/luciernagas/captura_02_en.png",
+          "ancho": 900,
+          "alto": 1600,
+          "alt": "Level selection screen with stars and locks."
+        },
+        {
+          "src": "/assets/img/luciernagas/captura_04_en.png",
+          "ancho": 900,
+          "alto": 1600,
+          "alt": "Hint highlighting the starting point and part of the path in green."
+        },
+        {
+          "src": "/assets/img/luciernagas/captura_05_en.png",
+          "ancho": 900,
+          "alto": 1600,
+          "alt": "Level completion screen with three stars."
+        }
+      ],
+      "pt": [
+        {
+          "src": "/assets/img/luciernagas/captura_01_es.png",
+          "ancho": 900,
+          "alto": 1600,
+          "alt": "Tabuleiro com um traço dourado que conecta os vaga-lumes."
+        },
+        {
+          "src": "/assets/img/luciernagas/captura_02_es.png",
+          "ancho": 900,
+          "alto": 1600,
+          "alt": "Seletor de níveis com estrelas e cadeados."
+        },
+        {
+          "src": "/assets/img/luciernagas/captura_04_es.png",
+          "ancho": 900,
+          "alto": 1600,
+          "alt": "Dica que destaca em verde o ponto de partida e parte do caminho."
+        },
+        {
+          "src": "/assets/img/luciernagas/captura_05_es.png",
+          "ancho": 900,
+          "alto": 1600,
+          "alt": "Tela de nível concluído com três estrelas."
+        }
+      ]
+    },
+    "arte": {
+      "es": [],
+      "en": [],
+      "pt": []
+    }
+  }
+}

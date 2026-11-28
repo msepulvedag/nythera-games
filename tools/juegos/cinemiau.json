@@ -1,0 +1,492 @@
+{
+  "slug": "cinemiau",
+  "orden": 1,
+  "estado": "proximamente",
+  "rutas": {
+    "es": {
+      "juego": "/cinemiau/",
+      "privacidad": "/cinemiau/privacidad/",
+      "condiciones": "/cinemiau/condiciones/"
+    },
+    "en": {
+      "juego": "/cinemiau/en/",
+      "privacidad": "/cinemiau/privacy/",
+      "condiciones": "/cinemiau/terms/"
+    },
+    "pt": {
+      "juego": "/cinemiau/pt/",
+      "privacidad": "/cinemiau/privacidade/",
+      "condiciones": "/cinemiau/termos/"
+    }
+  },
+  "etiqueta": {
+    "es": "Cinemiau",
+    "en": "Cinemiau",
+    "pt": "Cinemiau"
+  },
+  "pagina": {
+    "logo": {
+      "src": "/assets/img/cinemiau-logo.png",
+      "ancho": 634,
+      "alto": 340,
+      "alt": ""
+    },
+    "portada": null,
+    "abanico_portada": {
+      "es": [
+        {
+          "src": "/assets/img/posters/2001-odisea-del-gato.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/posters/catanic.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/posters/el-resplandor-miau.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        }
+      ],
+      "en": [
+        {
+          "src": "/assets/img/posters/en/2001-odisea-del-gato.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/posters/en/catanic.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/posters/en/el-resplandor-miau.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        }
+      ],
+      "pt": [
+        {
+          "src": "/assets/img/posters/pt/2001-odisea-del-gato.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/posters/pt/catanic.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/posters/pt/el-resplandor-miau.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        }
+      ]
+    },
+    "abanico_inicio": {
+      "es": [
+        {
+          "src": "/assets/img/posters/el-gato-padrino.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/posters/catanic.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/posters/el-mago-de-miauz.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        }
+      ],
+      "en": [
+        {
+          "src": "/assets/img/posters/en/el-gato-padrino.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/posters/en/catanic.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/posters/en/el-mago-de-miauz.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        }
+      ],
+      "pt": [
+        {
+          "src": "/assets/img/posters/pt/el-gato-padrino.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/posters/pt/catanic.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/posters/pt/el-mago-de-miauz.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": ""
+        }
+      ]
+    },
+    "textos": {
+      "es": {
+        "titulo": "Cinemiau: Puzzle de Gatos",
+        "bajada": "Ordena piedras de colores, completa el pixel art y gira la carta para descubrir el póster de una película… ¡protagonizada por gatos!",
+        "descripcion": "Cinemiau es un puzle relajado de ordenar colores y pixel art con pósters de cine protagonizados por gatos. Gratis, sin cuentas y sin conexión.",
+        "tarjeta": "Ordena piedras de colores, completa el pixel art y descubre el póster de una película… ¡protagonizada por gatos!",
+        "boton": "Ver Cinemiau",
+        "como_etiqueta": "Cómo se juega",
+        "como_titulo": "Un estreno por cada puzle",
+        "galeria_titulo": "",
+        "jugar_titulo": "Juega a tu manera",
+        "jugar": [
+          "Gratis y sin cuentas: tu progreso se guarda en tu dispositivo.",
+          "Funciona sin conexión.",
+          "Los anuncios empiezan en el nivel 9 y se quitan con una compra única.",
+          "Pistas si te quedas pensando y música relajante que puedes silenciar."
+        ],
+        "arte_etiqueta": "En cartelera",
+        "arte_titulo": "Algunos estrenos que vas a descubrir",
+        "privacidad": "Cinemiau es gratis con anuncios de Google AdMob, que puedes quitar con una compra única. Lee la [política de privacidad]({privacidad}) y las [condiciones del servicio]({condiciones}).",
+        "aviso": "Cinemiau es un juego independiente. Todas las ilustraciones son parodias originales con gatos; no están afiliadas ni respaldadas por ningún estudio, productor ni marca."
+      },
+      "en": {
+        "titulo": "Cinemiau: Cat Puzzle",
+        "bajada": "Sort colored stones, finish the pixel art and flip the card to reveal a movie poster starring… cats!",
+        "descripcion": "Cinemiau is a relaxing color sort and pixel art puzzle with movie posters starring cats. Free, no accounts, works offline.",
+        "tarjeta": "Sort colored stones, finish the pixel art and reveal a movie poster starring… cats!",
+        "boton": "See Cinemiau",
+        "como_etiqueta": "How it plays",
+        "como_titulo": "One premiere for every puzzle",
+        "galeria_titulo": "",
+        "jugar_titulo": "Play your way",
+        "jugar": [
+          "Free with no accounts: your progress stays on your device.",
+          "Works offline.",
+          "Ads start at level 9 and a one-time purchase removes them.",
+          "Hints when you get stuck, and relaxing music you can mute."
+        ],
+        "arte_etiqueta": "Now showing",
+        "arte_titulo": "A few premieres you will discover",
+        "privacidad": "Cinemiau is free with Google AdMob ads, which you can remove with a one-time purchase. Read the [privacy policy]({privacidad}) and the [terms of service]({condiciones}).",
+        "aviso": "Cinemiau is an independent game. All artwork is original cat-themed parody and is not affiliated with or endorsed by any studio, producer or brand."
+      },
+      "pt": {
+        "titulo": "Cinemiau: Puzzle de Gatos",
+        "bajada": "Ordene pedras coloridas, complete o pixel art e vire a carta para descobrir o pôster de um filme… estrelado por gatos!",
+        "descripcion": "Cinemiau é um quebra-cabeça relaxante de ordenar cores e pixel art com pôsteres de cinema estrelados por gatos. Grátis, sem contas e offline.",
+        "tarjeta": "Ordene pedras coloridas, complete o pixel art e descubra o pôster de um filme… estrelado por gatos!",
+        "boton": "Ver o Cinemiau",
+        "como_etiqueta": "Como se joga",
+        "como_titulo": "Uma estreia a cada quebra-cabeça",
+        "galeria_titulo": "",
+        "jugar_titulo": "Jogue do seu jeito",
+        "jugar": [
+          "Grátis e sem contas: o seu progresso fica no seu dispositivo.",
+          "Funciona offline.",
+          "Os anúncios começam no nível 9 e são removidos com uma compra única.",
+          "Dicas quando você travar e música relaxante que dá para silenciar."
+        ],
+        "arte_etiqueta": "Em cartaz",
+        "arte_titulo": "Algumas estreias que você vai descobrir",
+        "privacidad": "O Cinemiau é grátis com anúncios do Google AdMob, que você pode remover com uma compra única. Leia a [política de privacidade]({privacidad}) e os [termos de serviço]({condiciones}).",
+        "aviso": "O Cinemiau é um jogo independente. Todas as ilustrações são paródias originais com gatos; não são afiliadas nem endossadas por nenhum estúdio, produtor ou marca."
+      }
+    },
+    "pasos": {
+      "es": [
+        {
+          "titulo": "Ordena por colores",
+          "texto": "Toca un grupo de piedras del mismo color, guárdalo en la reserva si no tiene sitio y llévalo a sus huecos.",
+          "imagen": {
+            "src": "/assets/img/cinemiau/capturas/es/paso-1.webp",
+            "ancho": 560,
+            "alto": 1218,
+            "alt": "Captura de Cinemiau: Ordena por colores"
+          }
+        },
+        {
+          "titulo": "Completa el pixel art",
+          "texto": "El tablero se arma como un mosaico. Al colocar la última piedra se revela el cuadro y aparece el título.",
+          "imagen": {
+            "src": "/assets/img/cinemiau/capturas/es/paso-2.webp",
+            "ancho": 560,
+            "alto": 1218,
+            "alt": "Captura de Cinemiau: Completa el pixel art"
+          }
+        },
+        {
+          "titulo": "Descubre el póster",
+          "texto": "La carta gira y muestra el póster de la película: una parodia original protagonizada por gatos.",
+          "imagen": {
+            "src": "/assets/img/cinemiau/capturas/es/paso-3.webp",
+            "ancho": 560,
+            "alto": 1218,
+            "alt": "Captura de Cinemiau: Descubre el póster"
+          }
+        },
+        {
+          "titulo": "Llena tu cartelera",
+          "texto": "Cada estreno se guarda en tu Cartelera. Más de 100 películas, del terror a la ciencia ficción.",
+          "imagen": {
+            "src": "/assets/img/cinemiau/capturas/es/paso-4.webp",
+            "ancho": 560,
+            "alto": 1218,
+            "alt": "Captura de Cinemiau: Llena tu cartelera"
+          }
+        }
+      ],
+      "en": [
+        {
+          "titulo": "Sort by color",
+          "texto": "Tap a group of stones of the same color, keep it in the reserve if there's no room yet, and drop it into its spots.",
+          "imagen": {
+            "src": "/assets/img/cinemiau/capturas/en/paso-1.webp",
+            "ancho": 560,
+            "alto": 1218,
+            "alt": "Cinemiau screenshot: Sort by color"
+          }
+        },
+        {
+          "titulo": "Finish the pixel art",
+          "texto": "The board builds up like a mosaic. When the last stone lands, the artwork is revealed and the title appears.",
+          "imagen": {
+            "src": "/assets/img/cinemiau/capturas/en/paso-2.webp",
+            "ancho": 560,
+            "alto": 1218,
+            "alt": "Cinemiau screenshot: Finish the pixel art"
+          }
+        },
+        {
+          "titulo": "Reveal the poster",
+          "texto": "The card flips to show the movie poster: an original parody starring cats.",
+          "imagen": {
+            "src": "/assets/img/cinemiau/capturas/en/paso-3.webp",
+            "ancho": 560,
+            "alto": 1218,
+            "alt": "Cinemiau screenshot: Reveal the poster"
+          }
+        },
+        {
+          "titulo": "Fill your poster wall",
+          "texto": "Every premiere is saved in Now showing. Over 100 movies, from horror to sci-fi.",
+          "imagen": {
+            "src": "/assets/img/cinemiau/capturas/en/paso-4.webp",
+            "ancho": 560,
+            "alto": 1218,
+            "alt": "Cinemiau screenshot: Fill your poster wall"
+          }
+        }
+      ],
+      "pt": [
+        {
+          "titulo": "Ordene por cores",
+          "texto": "Toque em um grupo de pedras da mesma cor, guarde-o na reserva se ainda não houver espaço e leve-o até os seus lugares.",
+          "imagen": {
+            "src": "/assets/img/cinemiau/capturas/pt/paso-1.webp",
+            "ancho": 560,
+            "alto": 1218,
+            "alt": "Captura do Cinemiau: Ordene por cores"
+          }
+        },
+        {
+          "titulo": "Complete o pixel art",
+          "texto": "O tabuleiro se monta como um mosaico. Ao colocar a última pedra, o quadro é revelado e o título aparece.",
+          "imagen": {
+            "src": "/assets/img/cinemiau/capturas/pt/paso-2.webp",
+            "ancho": 560,
+            "alto": 1218,
+            "alt": "Captura do Cinemiau: Complete o pixel art"
+          }
+        },
+        {
+          "titulo": "Descubra o pôster",
+          "texto": "A carta gira e mostra o pôster do filme: uma paródia original estrelada por gatos.",
+          "imagen": {
+            "src": "/assets/img/cinemiau/capturas/pt/paso-3.webp",
+            "ancho": 560,
+            "alto": 1218,
+            "alt": "Captura do Cinemiau: Descubra o pôster"
+          }
+        },
+        {
+          "titulo": "Encha o seu mural",
+          "texto": "Cada estreia fica guardada em Em cartaz. Mais de 100 filmes, do terror à ficção científica.",
+          "imagen": {
+            "src": "/assets/img/cinemiau/capturas/pt/paso-4.webp",
+            "ancho": 560,
+            "alto": 1218,
+            "alt": "Captura do Cinemiau: Encha o seu mural"
+          }
+        }
+      ]
+    },
+    "galeria": {
+      "es": [],
+      "en": [],
+      "pt": []
+    },
+    "arte": {
+      "es": [
+        {
+          "src": "/assets/img/posters/el-gato-padrino.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Póster de El Gato Padrino",
+          "titulo": "El Gato Padrino"
+        },
+        {
+          "src": "/assets/img/posters/catanic.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Póster de Catánic",
+          "titulo": "Catánic"
+        },
+        {
+          "src": "/assets/img/posters/el-mago-de-miauz.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Póster de El Mago de Miauz",
+          "titulo": "El Mago de Miauz"
+        },
+        {
+          "src": "/assets/img/posters/2001-odisea-del-gato.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Póster de 2001: Odisea del Gato",
+          "titulo": "2001: Odisea del Gato"
+        },
+        {
+          "src": "/assets/img/posters/desayuno-con-sardinas.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Póster de Desayuno con Sardinas",
+          "titulo": "Desayuno con Sardinas"
+        },
+        {
+          "src": "/assets/img/posters/el-resplandor-miau.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Póster de El Resplandor Miau",
+          "titulo": "El Resplandor Miau"
+        }
+      ],
+      "en": [
+        {
+          "src": "/assets/img/posters/en/el-gato-padrino.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Poster for The Catfather",
+          "titulo": "The Catfather"
+        },
+        {
+          "src": "/assets/img/posters/en/catanic.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Poster for Catanic",
+          "titulo": "Catanic"
+        },
+        {
+          "src": "/assets/img/posters/en/el-mago-de-miauz.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Poster for The Wizard of Paws",
+          "titulo": "The Wizard of Paws"
+        },
+        {
+          "src": "/assets/img/posters/en/2001-odisea-del-gato.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Poster for 2001: A Space Catyssey",
+          "titulo": "2001: A Space Catyssey"
+        },
+        {
+          "src": "/assets/img/posters/en/desayuno-con-sardinas.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Poster for Breakfast at Sardine's",
+          "titulo": "Breakfast at Sardine's"
+        },
+        {
+          "src": "/assets/img/posters/en/el-resplandor-miau.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Poster for The Shining Meow",
+          "titulo": "The Shining Meow"
+        }
+      ],
+      "pt": [
+        {
+          "src": "/assets/img/posters/pt/el-gato-padrino.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Pôster de O Gato Poderoso Chefão",
+          "titulo": "O Gato Poderoso Chefão"
+        },
+        {
+          "src": "/assets/img/posters/pt/catanic.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Pôster de Gatanic",
+          "titulo": "Gatanic"
+        },
+        {
+          "src": "/assets/img/posters/pt/el-mago-de-miauz.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Pôster de O Mágico de Miauz",
+          "titulo": "O Mágico de Miauz"
+        },
+        {
+          "src": "/assets/img/posters/pt/2001-odisea-del-gato.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Pôster de 2001: Uma Odisseia no Gatoespaço",
+          "titulo": "2001: Uma Odisseia no Gatoespaço"
+        },
+        {
+          "src": "/assets/img/posters/pt/desayuno-con-sardinas.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Pôster de Bonequinha de Sardinha",
+          "titulo": "Bonequinha de Sardinha"
+        },
+        {
+          "src": "/assets/img/posters/pt/el-resplandor-miau.jpg",
+          "ancho": 400,
+          "alto": 600,
+          "alt": "Pôster de O Iluminado Miau",
+          "titulo": "O Iluminado Miau"
+        }
+      ]
+    }
+  }
+}
