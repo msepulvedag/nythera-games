@@ -1,0 +1,28 @@
+{
+ "slug": "glaciko",
+ "orden": 3,
+ "estado": "proximamente",
+ "rutas": {
+  "es": {
+   "juego": "/glaciko/",
+   "privacidad": "/glaciko/privacidad/",
+   "condiciones": "/glaciko/condiciones/"
+  },
+  "en": {
+   "juego": "/glaciko/en/",
+   "privacidad": "/glaciko/privacy/",
+   "condiciones": "/glaciko/terms/"
+  },
+  "pt": {
+   "juego": "/glaciko/pt/",
+   "privacidad": "/glaciko/privacidade/",
+   "condiciones": "/glaciko/termos/"
+  }
+ },
+ "etiqueta": {
+  "es": "Glaciko",
+  "en": "Glaciko",
+  "pt": "Glaciko"
+ },
+ "pagina": null
+}
