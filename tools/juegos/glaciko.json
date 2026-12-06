@@ -24,5 +24,205 @@
   "en": "Glaciko",
   "pt": "Glaciko"
  },
- "pagina": null
+ "pagina": {
+  "logo": {
+   "src": "/assets/img/glaciko/glaciko-logo.png",
+   "ancho": 800,
+   "alto": 315
+  },
+  "portada": {
+   "src": "/assets/img/glaciko/glaciko-portada.jpg",
+   "ancho": 1200,
+   "alto": 675
+  },
+  "abanico_portada": {
+   "es": [],
+   "en": [],
+   "pt": []
+  },
+  "abanico_inicio": {
+   "es": [],
+   "en": [],
+   "pt": []
+  },
+  "textos": {
+   "es": {
+    "titulo": "Glaciko: Puzzle de Bloques",
+    "titulo_pagina": "Glaciko: Puzzle de Bloques · Juego y soporte · Nythera Games",
+    "bajada": "Coloca nieve, rompe el hielo y rescata a los animales polares.",
+    "descripcion": "Arrastra montículos de nieve, completa filas y columnas y libera a pingüinos, focas y zorros atrapados en el hielo. 100 niveles y un modo Infinito.",
+    "tarjeta": "Rescata animales polares atrapados en el hielo con un puzle de bloques relajante.",
+    "boton": "Ver Glaciko",
+    "como_etiqueta": "",
+    "como_titulo": "Cómo se juega",
+    "galeria_titulo": "Así se ve",
+    "jugar_titulo": "Juega a tu ritmo",
+    "jugar": [
+     "100 niveles con animales atrapados en el hielo y una dificultad que sube poco a poco.",
+     "Modo Infinito: supera tu récord con combos y explosiones heladas.",
+     "Un Refugio con 9 animales polares por coleccionar.",
+     "Sin temporizadores ni cuentas. Tu progreso se guarda en tu dispositivo.",
+     "Ajusta los efectos, la música y la vibración. En español, inglés y portugués."
+    ],
+    "arte_etiqueta": "",
+    "arte_titulo": "",
+    "privacidad": "Gratis. Tiene anuncios y una compra única «Sin anuncios» los elimina.",
+    "aviso": ""
+   },
+   "en": {
+    "titulo": "Glaciko: Block Puzzle",
+    "titulo_pagina": "Glaciko: Block Puzzle · Game and support · Nythera Games",
+    "bajada": "Place snow, break the ice and rescue the polar animals.",
+    "descripcion": "Drag snow mounds, complete rows and columns and free the penguins, seals and foxes trapped in the ice. 100 levels and an Endless mode.",
+    "tarjeta": "Rescue polar animals trapped in the ice with a relaxing block puzzle.",
+    "boton": "See Glaciko",
+    "como_etiqueta": "",
+    "como_titulo": "How it plays",
+    "galeria_titulo": "What it looks like",
+    "jugar_titulo": "Play at your own pace",
+    "jugar": [
+     "100 levels with animals trapped in the ice and a difficulty that rises gently.",
+     "Endless mode: beat your record with combos and icy blasts.",
+     "A Shelter with 9 polar animals to collect.",
+     "No timers or accounts. Your progress is saved on your device.",
+     "Adjust effects, music and vibration. In Spanish, English and Portuguese."
+    ],
+    "arte_etiqueta": "",
+    "arte_titulo": "",
+    "privacidad": "Free to play. It has ads, and a one-time “No Ads” purchase removes them.",
+    "aviso": ""
+   },
+   "pt": {
+    "titulo": "Glaciko: Jogo de Blocos",
+    "titulo_pagina": "Glaciko: Jogo de Blocos · Jogo e suporte · Nythera Games",
+    "bajada": "Coloque neve, quebre o gelo e resgate os animais polares.",
+    "descripcion": "Arraste montinhos de neve, complete linhas e colunas e liberte pinguins, focas e raposas presos no gelo. 100 níveis e um modo Infinito.",
+    "tarjeta": "Resgate animais polares presos no gelo com um quebra-cabeça de blocos relaxante.",
+    "boton": "Ver Glaciko",
+    "como_etiqueta": "",
+    "como_titulo": "Como se joga",
+    "galeria_titulo": "Veja como é",
+    "jugar_titulo": "Jogue no seu ritmo",
+    "jugar": [
+     "100 níveis com animais presos no gelo e uma dificuldade que sobe aos poucos.",
+     "Modo Infinito: supere seu recorde com combos e explosões geladas.",
+     "Um Abrigo com 9 animais polares para colecionar.",
+     "Sem cronômetros nem contas. Seu progresso fica salvo no seu dispositivo.",
+     "Ajuste os efeitos, a música e a vibração. Em espanhol, inglês e português."
+    ],
+    "arte_etiqueta": "",
+    "arte_titulo": "",
+    "privacidad": "Grátis. Tem anúncios e uma compra única «Sem anúncios» os remove.",
+    "aviso": ""
+   }
+  },
+  "pasos": {
+   "es": [
+    {
+     "titulo": "Arrastra la nieve",
+     "texto": "Coloca los montículos de nieve en el tablero y completa filas o columnas para derretirlas.",
+     "imagen": {
+      "src": "/assets/img/glaciko/glaciko-paso-es-01.jpg",
+      "ancho": 560,
+      "alto": 1218,
+      "alt": "Captura de Glaciko: Arrastra la nieve"
+     }
+    },
+    {
+     "titulo": "Rompe el hielo",
+     "texto": "Cada línea completa agrieta el hielo. Cuando un animal queda libre, se va a su Refugio.",
+     "imagen": {
+      "src": "/assets/img/glaciko/glaciko-paso-es-02.jpg",
+      "ancho": 560,
+      "alto": 1218,
+      "alt": "Captura de Glaciko: Rompe el hielo"
+     }
+    },
+    {
+     "titulo": "Haz combos",
+     "texto": "Completa varias líneas a la vez para lograr combos y explosiones heladas.",
+     "imagen": {
+      "src": "/assets/img/glaciko/glaciko-paso-es-03.jpg",
+      "ancho": 560,
+      "alto": 1218,
+      "alt": "Captura de Glaciko: Haz combos"
+     }
+    }
+   ],
+   "en": [
+    {
+     "titulo": "Drag the snow",
+     "texto": "Place the snow mounds on the board and complete rows or columns to melt them.",
+     "imagen": {
+      "src": "/assets/img/glaciko/glaciko-paso-en-01.jpg",
+      "ancho": 560,
+      "alto": 1218,
+      "alt": "Glaciko screenshot: Drag the snow"
+     }
+    },
+    {
+     "titulo": "Break the ice",
+     "texto": "Every completed line cracks the ice. When an animal is free, it runs to its Shelter.",
+     "imagen": {
+      "src": "/assets/img/glaciko/glaciko-paso-en-02.jpg",
+      "ancho": 560,
+      "alto": 1218,
+      "alt": "Glaciko screenshot: Break the ice"
+     }
+    },
+    {
+     "titulo": "Chain combos",
+     "texto": "Complete several lines at once for combos and icy blasts.",
+     "imagen": {
+      "src": "/assets/img/glaciko/glaciko-paso-en-03.jpg",
+      "ancho": 560,
+      "alto": 1218,
+      "alt": "Glaciko screenshot: Chain combos"
+     }
+    }
+   ],
+   "pt": [
+    {
+     "titulo": "Arraste a neve",
+     "texto": "Coloque os montinhos de neve no tabuleiro e complete linhas ou colunas para derretê-los.",
+     "imagen": {
+      "src": "/assets/img/glaciko/glaciko-paso-pt-01.jpg",
+      "ancho": 560,
+      "alto": 1218,
+      "alt": "Captura de tela do Glaciko: Arraste a neve"
+     }
+    },
+    {
+     "titulo": "Quebre o gelo",
+     "texto": "Cada linha completa racha o gelo. Quando um animal fica livre, ele corre para o seu Abrigo.",
+     "imagen": {
+      "src": "/assets/img/glaciko/glaciko-paso-pt-02.jpg",
+      "ancho": 560,
+      "alto": 1218,
+      "alt": "Captura de tela do Glaciko: Quebre o gelo"
+     }
+    },
+    {
+     "titulo": "Faça combos",
+     "texto": "Complete várias linhas de uma vez para fazer combos e explosões geladas.",
+     "imagen": {
+      "src": "/assets/img/glaciko/glaciko-paso-pt-03.jpg",
+      "ancho": 560,
+      "alto": 1218,
+      "alt": "Captura de tela do Glaciko: Faça combos"
+     }
+    }
+   ]
+  },
+  "galeria": {
+   "es": [],
+   "en": [],
+   "pt": []
+  },
+  "arte": {
+   "es": [],
+   "en": [],
+   "pt": []
+  }
+ }
 }
