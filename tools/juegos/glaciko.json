@@ -1,7 +1,7 @@
 {
  "slug": "glaciko",
  "orden": 3,
- "estado": "proximamente",
+ "estado": "publicado",
  "rutas": {
   "es": {
    "juego": "/glaciko/",
@@ -164,7 +164,7 @@
      "titulo": "Break the ice",
      "texto": "Every completed line cracks the ice. When an animal is free, it runs to its Shelter.",
      "imagen": {
-      "src": "/assets/img/glaciko/glaciko-paso-en-02.jpg",
+      "src": "/assets/img/glaciko/glaciko-paso-es-02.jpg",
       "ancho": 560,
       "alto": 1218,
       "alt": "Glaciko screenshot: Break the ice"
@@ -224,5 +224,8 @@
    "en": [],
    "pt": []
   }
+ },
+ "tiendas": {
+  "app_store": "https://apps.apple.com/app/id6843511350"
  }
 }

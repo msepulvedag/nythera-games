@@ -16,13 +16,13 @@ LEGAL = {'privacidad': 'f_privacy', 'condiciones': 'f_terms'}
 PRIVACY_LINK = re.compile(r'\[([^\]\n]+)\]\(\{(privacidad|condiciones)\}\)')
 STYLESHEET = '<link rel="stylesheet" href="/style.css?v=7">'
 UI = {
-    'es': dict(proximamente='Próximamente', publicado='Disponible', home='Inicio', about='Nosotros', privacy='Privacidad', terms='Condiciones', brand='Nythera Games, inicio', nav='Principal', langnav='Idioma',
+    'es': dict(proximamente='Próximamente', publicado='Disponible', app_store='Descargar en App Store', home='Inicio', about='Nosotros', privacy='Privacidad', terms='Condiciones', brand='Nythera Games, inicio', nav='Principal', langnav='Idioma',
                f_studio='Nythera', f_about='Acerca de nosotros', f_contact='Contacto', f_games='Nuestros juegos', f_legal='Legal',
                f_privacy='Política de privacidad', f_terms='Condiciones del servicio', f_tag='Juegos pequeños para noches tranquilas.', f_place='Santiago, Chile'),
-    'en': dict(proximamente='Coming soon', publicado='Available', home='Home', about='About', privacy='Privacy', terms='Terms', brand='Nythera Games, home', nav='Main', langnav='Language',
+    'en': dict(proximamente='Coming soon', publicado='Available', app_store='Download on the App Store', home='Home', about='About', privacy='Privacy', terms='Terms', brand='Nythera Games, home', nav='Main', langnav='Language',
                f_studio='Nythera', f_about='About us', f_contact='Contact', f_games='Our games', f_legal='Legal',
                f_privacy='Privacy policy', f_terms='Terms of service', f_tag='Small games for quiet nights.', f_place='Santiago, Chile'),
-    'pt': dict(proximamente='Em breve', publicado='Disponível', home='Início', about='Sobre nós', privacy='Privacidade', terms='Termos', brand='Nythera Games, início', nav='Principal', langnav='Idioma',
+    'pt': dict(proximamente='Em breve', publicado='Disponível', app_store='Baixar na App Store', home='Início', about='Sobre nós', privacy='Privacidade', terms='Termos', brand='Nythera Games, início', nav='Principal', langnav='Idioma',
                f_studio='Nythera', f_about='Sobre nós', f_contact='Contato', f_games='Nossos jogos', f_legal='Informações legais',
                f_privacy='Política de privacidade', f_terms='Termos de serviço', f_tag='Jogos pequenos para noites tranquilas.', f_place='Santiago, Chile'),
 }
@@ -178,8 +178,14 @@ def footer(lang, games):
 </div></footer>'''
 
 
-def chips(lang, state):
-    return f'<ul class="chips"><li class="chip chip--estado">{UI[lang][state]}</li><li class="chip">iPhone</li><li class="chip">Android</li></ul>'
+def chips(lang, game):
+    stores = game.get('tiendas') or {}
+    platforms = ['iPhone', 'Android']
+    if stores:
+        soon = f"Android · {UI[lang]['proximamente']}"
+        platforms = (['iPhone', 'iPad'] if stores.get('app_store') else []) + ['Android' if stores.get('google_play') else soon]
+    items = ''.join(f'<li class="chip">{name}</li>' for name in platforms)
+    return f'<ul class="chips"><li class="chip chip--estado">{UI[lang][game["estado"]]}</li>{items}</ul>'
 
 
 def image(img, css='', *, lazy=False, style=''):
@@ -211,6 +217,11 @@ def actions(route, label):
     return f'<div class="actions">{button}</div>\n'
 
 
+def store_buttons(lang, game):
+    url = (game.get('tiendas') or {}).get('app_store')
+    return actions(url, UI[lang]['app_store']) if url else ''
+
+
 def fan(images, css, *, lazy=False):
     if not images:
         return ''
@@ -234,7 +245,7 @@ def card(lang, game):
     return f'''<article class="game" data-product="{attr(game['slug'])}">
 <div class="game-text">
 {image(page['logo'], 'game-logo', lazy=page['portada'] is None)}
-{title}{chips(lang, game['estado'])}
+{title}{chips(lang, game)}
 {description}{actions(route, t['boton'])}</div>
 {art}</article>
 '''
@@ -400,8 +411,8 @@ def game_page(lang, game, games):
 <div class="wrap">
 <div class="hero-text">
 {logo}
-{intro}{chips(lang, game['estado'])}
-</div>
+{intro}{chips(lang, game)}
+{store_buttons(lang, game)}</div>
 {art}</div>
 </section>
 
