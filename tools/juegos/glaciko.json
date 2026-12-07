@@ -60,6 +60,7 @@
     "jugar": [
      "100 niveles con animales atrapados en el hielo y una dificultad que sube poco a poco.",
      "Modo Infinito: supera tu récord con combos y explosiones heladas.",
+     "Cinco ayudas: Retroceso, Remolino, Arpón, Estallido y Ventisca.",
      "Un Refugio con 9 animales polares por coleccionar.",
      "Sin temporizadores ni cuentas. Tu progreso se guarda en tu dispositivo.",
      "Ajusta los efectos, la música y la vibración. En español, inglés y portugués."
@@ -83,6 +84,7 @@
     "jugar": [
      "100 levels with animals trapped in the ice and a difficulty that rises gently.",
      "Endless mode: beat your record with combos and icy blasts.",
+     "Five helps: Rewind, Swirl, Harpoon, Blast and Blizzard.",
      "A Shelter with 9 polar animals to collect.",
      "No timers or accounts. Your progress is saved on your device.",
      "Adjust effects, music and vibration. In Spanish, English and Portuguese."
@@ -106,6 +108,7 @@
     "jugar": [
      "100 níveis com animais presos no gelo e uma dificuldade que sobe aos poucos.",
      "Modo Infinito: supere seu recorde com combos e explosões geladas.",
+     "Cinco ajudas: Retrocesso, Redemoinho, Arpão, Estouro e Nevasca.",
      "Um Abrigo com 9 animais polares para colecionar.",
      "Sem cronômetros nem contas. Seu progresso fica salvo no seu dispositivo.",
      "Ajuste os efeitos, a música e a vibração. Em espanhol, inglês e português."
@@ -215,9 +218,66 @@
    ]
   },
   "galeria": {
-   "es": [],
-   "en": [],
-   "pt": []
+   "es": [
+    {
+     "src": "/assets/img/glaciko/glaciko-galeria-es-01.jpg",
+     "ancho": 560,
+     "alto": 1218,
+     "alt": "la ayuda Estallido"
+    },
+    {
+     "src": "/assets/img/glaciko/glaciko-galeria-es-02.jpg",
+     "ancho": 560,
+     "alto": 1218,
+     "alt": "la ayuda Ventisca"
+    },
+    {
+     "src": "/assets/img/glaciko/glaciko-galeria-es-03.jpg",
+     "ancho": 560,
+     "alto": 1218,
+     "alt": "portada del juego"
+    }
+   ],
+   "en": [
+    {
+     "src": "/assets/img/glaciko/glaciko-galeria-en-01.jpg",
+     "ancho": 560,
+     "alto": 1218,
+     "alt": "the Blast help"
+    },
+    {
+     "src": "/assets/img/glaciko/glaciko-galeria-en-02.jpg",
+     "ancho": 560,
+     "alto": 1218,
+     "alt": "the Blizzard help"
+    },
+    {
+     "src": "/assets/img/glaciko/glaciko-galeria-en-03.jpg",
+     "ancho": 560,
+     "alto": 1218,
+     "alt": "game cover"
+    }
+   ],
+   "pt": [
+    {
+     "src": "/assets/img/glaciko/glaciko-galeria-pt-01.jpg",
+     "ancho": 560,
+     "alto": 1218,
+     "alt": "a ajuda Estouro"
+    },
+    {
+     "src": "/assets/img/glaciko/glaciko-galeria-pt-02.jpg",
+     "ancho": 560,
+     "alto": 1218,
+     "alt": "a ajuda Nevasca"
+    },
+    {
+     "src": "/assets/img/glaciko/glaciko-galeria-pt-03.jpg",
+     "ancho": 560,
+     "alto": 1218,
+     "alt": "capa do jogo"
+    }
+   ]
   },
   "arte": {
    "es": [],
