@@ -17,7 +17,8 @@ function tone(bus,t,f,end,vol,attack,duration,type='sine'){
  osc.connect(env);osc.start(t);osc.stop(t+duration+.02);osc.onended=()=>env.disconnect()
 }
 function init(){
- ctx=new AudioContext();master=gain(ctx.destination);bed=gain(master);phone=gain(master);notes=gain(master)
+ ctx=new AudioContext();master=gain(ctx.destination);const room=gain(master,0.4) // Ambiente a −8 dB. El peluche sigue conectado a master.
+ bed=gain(room);phone=gain(room);notes=gain(room)
  const air=ctx.createBuffer(1,ctx.sampleRate*7,ctx.sampleRate),samples=air.getChannelData(0)
  for(let i=0;i<samples.length;i++)samples[i]=(Math.random()*2-1)*Math.min(1,i/500,(samples.length-i)/500)
  wind=ctx.createBufferSource();wind.buffer=air;wind.loop=true

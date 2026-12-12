@@ -2,6 +2,7 @@
 const rows=`Idioma|Idioma|Language
 La habitación de Nyx|O quarto de Nyx|Nyx’s room
 La habitación|O quarto|The room
+Pistas|Dicas|Hints
 Ocultar pistas|Ocultar dicas|Hide hints
 Mostrar pistas|Mostrar dicas|Show hints
 Menú|Menu|Menu
@@ -94,10 +95,13 @@ function update(el){
 }
 const areas=['main','#object','dialog','#bar','#voicebar','#lines','#quit','#bootNyx','#panel iframe','#still'].map(s=>document.querySelector(s)).filter(Boolean)
 const watch=new MutationObserver(events=>{for(let e of events)if(e.type==='childList')e.addedNodes.forEach(update);else update(e.target)})
+const hints=document.querySelector('#guide')
+function hintTitle(){hints.title=translate(hints.getAttribute('aria-pressed')==='true'?'Ocultar pistas':'Mostrar pistas')}
+new MutationObserver(hintTitle).observe(hints,{attributeFilter:['aria-pressed']})
 function apply(code){
  lang=code;picker.value=lang;document.documentElement.lang=lang
  document.title='Nythera Games · '+translate('La habitación de Nyx')
- areas.forEach(update)
+ areas.forEach(update);hintTitle()
  document.querySelector('#legalRoom a').href='/legal/?lang='+lang
 }
 let saved
