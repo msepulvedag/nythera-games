@@ -14,6 +14,58 @@ document.documentElement.dataset.escena=ESCENA
 const LOGO_ESCENA={noche:'recursos/logo-h-blanco.webp',madrugada:'recursos/logo-h-blanco.webp',amanecer:'recursos/logo-h-blanco.webp',dia:'recursos/logo-h-negro.webp',atardecer:'recursos/logo-h-blanco.webp'}
 const IMG_ESCENA={amanecer:'recursos/escena-amanecer.webp',dia:'recursos/escena-dia.webp',atardecer:'recursos/escena-atardecer.webp',madrugada:'recursos/escena-madrugada.webp'}
 </script>
+<style>
+#splash{position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:radial-gradient(ellipse at 50% 38%,#2a1240 0,#12071f 55%,#090411 100%);color:#e9d9f4;font:15px Georgia,serif;transition:opacity .6s ease,visibility .6s}
+#splash.fin{opacity:0;visibility:hidden}
+#splash img{width:min(60vw,320px);height:auto;animation:splashRespira 3.2s ease-in-out infinite alternate}
+#splash .barra{width:min(52vw,220px);height:3px;border-radius:3px;background:#ffffff22;overflow:hidden}
+#splash .barra i{display:block;height:100%;width:3%;background:linear-gradient(90deg,#c9a0ff,#fff3dd);transition:width .35s ease-out}
+#splash p{margin:0;letter-spacing:.08em;font-size:13px;opacity:.8}
+@keyframes splashRespira{from{opacity:.78;transform:scale(.985)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){#splash,#splash img,#splash .barra i{transition:none;animation:none}}
+</style><noscript><style>#splash{display:none}</style></noscript>
+<div id="splash" role="status" aria-live="polite"><img src="recursos/logo-h-blanco.webp" alt="Nythera Games" width="698" height="160"><div class="barra"><i></i></div><p>Preparando la habitación…</p></div>
+<script>
+/* Precarga: baja y decodifica lo que la habitación va a necesitar para que las secciones abran sin esperas.
+   El splash se va cuando termina (mínimo 0,9 s, máximo 12 s). Los vídeos pesados siguen después, en segundo plano. */
+(()=>{
+const sp=document.getElementById('splash');if(!sp)return
+const barra=sp.querySelector('.barra i'),txt=sp.querySelector('p')
+let L='es';try{L=localStorage.getItem('nythera.lang')||(navigator.language||'es').slice(0,2)}catch{}
+txt.textContent=({es:'Preparando la habitación…',pt:'Preparando o quarto…',en:'Getting the room ready…'})[L]||'Preparando la habitación…'
+const noche=ESCENA==='noche'
+const ESC={noche:'recursos/01-habitacion.webp',madrugada:'recursos/escena-madrugada.webp',amanecer:'recursos/escena-amanecer.webp',dia:'recursos/escena-dia.webp',atardecer:'recursos/escena-atardecer.webp'}
+const MON={noche:'recursos/monitor-color.webp',madrugada:'recursos/monitor-color.webp',amanecer:'recursos/monitor-amanecer.webp',dia:'recursos/monitor-dia.webp',atardecer:'recursos/monitor-atardecer.webp'}
+const OSI={noche:'recursos/nythera-os-escritorio.webp',madrugada:'recursos/nythera-os-escritorio.webp',amanecer:'recursos/os-amanecer.webp',dia:'recursos/os-dia.webp',atardecer:'recursos/os-atardecer.webp'}
+const LOGO={dia:'recursos/logo-h-negro.webp'}
+const decodificar=[ESC[ESCENA],LOGO[ESCENA]||'recursos/logo-h-blanco.webp',MON[ESCENA],OSI[ESCENA],'recursos/celular-frontal.webp']
+const resto=['recursos/celular-manos.html','recursos/celular-tiendas.html','recursos/nythera-os-estudio.webp','recursos/celular-oficial.webp','recursos/frasco.webp','recursos/tapa.webp','recursos/luciernaga.webp','recursos/peluche.webp','recursos/congelado.webp','recursos/bufanda-martillo.webp',
+ ...(noche?['recursos/escucha-v3-fin.webp','recursos/nyx-dialogo.webp','recursos/nyx-parpados.webp','recursos/nyx-gestos.jpg','recursos/nyx.webp','recursos/nyx-saludo.mp3','recursos/nyx-1.mp3','recursos/nyx-2.mp3','recursos/nyx-3.mp3','recursos/nyx-4.mp3','recursos/nyx-5.mp3']:[]),
+ ...["/recursos/img/04e0080df289.webp", "/recursos/img/088515dfae06.webp", "/recursos/img/1f9a2163ffcb.webp", "/recursos/img/2241bfb624d7.webp", "/recursos/img/25c7a7490615.webp", "/recursos/img/26f319c2440b.webp", "/recursos/img/3343d28925b3.webp", "/recursos/img/34d5f8b5b56e.webp", "/recursos/img/3abe2165685a.webp", "/recursos/img/3d36bce64774.webp", "/recursos/img/40a7941bf3f7.webp", "/recursos/img/40da11a64530.webp", "/recursos/img/4378afffe812.webp", "/recursos/img/56afece3d78e.webp", "/recursos/img/5fe8535183a1.webp", "/recursos/img/615917b8c030.webp", "/recursos/img/6bc4d24f2e8b.webp", "/recursos/img/6ce5390506d8.webp", "/recursos/img/6d2d485b4022.webp", "/recursos/img/7c293731c568.webp", "/recursos/img/7d16dd48b792.webp", "/recursos/img/7e0fc9d89815.webp", "/recursos/img/82db7ec98488.webp", "/recursos/img/8a27bc27c296.webp", "/recursos/img/8e70a803baef.webp", "/recursos/img/9116488cb482.svg", "/recursos/img/935dc44db338.webp", "/recursos/img/993ba5db2fe0.webp", "/recursos/img/a55bce0e0844.webp", "/recursos/img/ae675f20771f.webp", "/recursos/img/bb34bd7446a5.webp", "/recursos/img/bd958f0edaa0.svg", "/recursos/img/c403868151b9.webp", "/recursos/img/c8bbd20844d5.webp", "/recursos/img/d19eae6b1aa5.webp", "/recursos/img/d39a88737551.webp", "/recursos/img/de485b7377c1.webp", "/recursos/img/de8d8155e77f.webp", "/recursos/img/e34678407af4.webp", "/recursos/img/e484bccd5037.webp", "/recursos/img/e5eed949f507.webp", "/recursos/img/ea81b53dbf3d.webp", "/recursos/img/ebaf04538387.webp", "/recursos/img/ed8141a52d05.webp", "/recursos/img/ee838230c407.webp", "/recursos/img/efda6bd1c076.webp", "/recursos/img/f943461140a1.webp", "/recursos/img/fb058525dd77.webp"]]
+const cola=[...new Set([...decodificar,...resto])],total=cola.length+1,guarda=[]
+let hechos=0,cargada=document.readyState==='complete',terminado=false,pendiente=0
+const t0=performance.now()
+function avanza(){hechos++;barra.style.width=Math.max(3,Math.round(hechos/total*100))+'%';revisa()}
+function una(u){
+ return new Promise(ok=>{
+  if(/\.(png|webp|jpg|svg)$/.test(u)){const i=new Image();i.decoding='async';i.onload=()=>(decodificar.includes(u)&&i.decode?i.decode().catch(()=>{}):Promise.resolve()).then(ok);i.onerror=ok;i.src=u;guarda.push(i)}
+  else fetch(u).then(r=>r.blob()).then(ok,ok)
+ }).then(avanza)
+}
+async function carga(){for(let n=0;n<6;n++)(async()=>{while(cola.length)await una(cola.shift())})()}
+function revisa(){if(terminado||hechos<total)return;const falta=900-(performance.now()-t0);if(falta<=0)fin();else setTimeout(revisa,falta+20)}
+function fin(){
+ if(terminado)return;terminado=true
+ sp.classList.add('fin');setTimeout(()=>sp.remove(),700)
+ const c=navigator.connection
+ if(noche&&!(c&&(c.saveData||/2g/.test(c.effectiveType||'')))) for(const u of ['recursos/nyx-saludo.mp4','recursos/nyx-vuelta.mp4']){const v=document.createElement('video');v.preload='auto';v.muted=true;v.src=u;v.load();guarda.push(v)}
+}
+addEventListener('load',()=>{cargada=true;avanza()},{once:true})
+if(cargada)avanza()
+setTimeout(fin,12000)
+carga()
+})()
+</script>
 <link rel="stylesheet" href="recursos/frasco.css"><link rel="preload" as="image" href="recursos/congelado.webp"><link rel="stylesheet" href="recursos/peluche.css"><style>
 *{box-sizing:border-box}body{margin:0;display:grid;place-items:center;min-height:100dvh;color:#fff2da;background:#090512;font:16px system-ui}button{cursor:pointer;font:inherit;color:inherit;background:none;border:0}button:focus-visible{outline:2px solid #ffd990}
 main{width:min(100vw,177.68dvh);aspect-ratio:1672/941;position:relative;background:center/cover url(/recursos/img/82db7ec98488.webp);container-type:inline-size}
@@ -150,7 +202,7 @@ main.focus :is(.spot,header){opacity:0}header,.spot{transition:opacity .22s}#vie
 #uiOS button:nth-child(5),#uiOS button:nth-child(6){top:54%}
 #uiOS button:nth-child(7){left:76.35%;top:60.5%;width:7.15%;height:14.1%}
 #uiOS button:is(:hover,:focus-visible){outline:0;box-shadow:inset 0 0 0 max(1px,.15cqw) #ffda8c}
-#panel.phoneMode{background:center/contain no-repeat url(recursos/fin-video.webp),#090512}#panel.phoneMode #bar{position:absolute}#greeting{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none}
+#panel.phoneMode{background:center/contain no-repeat url(recursos/celular-frontal.webp),#090512}#panel.phoneMode #bar{position:absolute}#greeting{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none}
 #portrait:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 54%,#090318ba 74%);pointer-events:none;transition:opacity .5s}
 #voicebar,#lines{z-index:2}
 #talk.intro #lines,#talk.intro #portrait:after{opacity:0;visibility:hidden}
