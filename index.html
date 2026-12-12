@@ -416,7 +416,7 @@ const PUNTOS={nyx:[24,40,11,16,95,20],phone:[22,56,7,13,97,65],music:[49,80,16,1
 const CAMBIOS={
  madrugada:{nyx:null,phone:[31,81,7,8,50,50]},
  amanecer:{nyx:null,phone:[31,81,7,8,50,50]},
- atardecer:{nyx:[15,55,16,34,50,18],phone:[31,81,7,8,50,50]},
+ atardecer:{nyx:[19,41,11,17,50,30],libro:[30,61,15,18,50,50],phone:[31,81,7,8,50,50]},
  dia:{nyx:[71,47,9,26,50,12],phone:[31,81,7,8,50,50],os:[81.5,38,9,13,50,12],hielo:[88.5,42.5,6,10,50,30],mail:null}}
 if(!ESCENAS[ESCENA].luz)(CAMBIOS[ESCENA]=CAMBIOS[ESCENA]||{}).luz=null
 for(let [id,x,y,w,h,px,py] of Object.keys(PUNTOS).map(k=>{const c=(CAMBIOS[ESCENA]||{})[k];return c===null?null:[k,...(c||PUNTOS[k])]}).filter(Boolean)){
@@ -760,7 +760,7 @@ function openNights(){
  if(nightOpen)return
  nightOpen=true;main.inert=true;nights.hidden=false;view.classList.add('riding')
  const d=nights.contentDocument
- if(ESCENA!=='noche'&&d){d.documentElement.style.setProperty('--escena','url('+IMG_ESCENA[ESCENA]+')');d.documentElement.style.setProperty('--pos','50%')}
+ if(ESCENA!=='noche'&&d){d.documentElement.style.setProperty('--escena','url('+IMG_ESCENA[ESCENA]+')');d.documentElement.style.setProperty('--pos','50%');const m=d.getElementById('mirror');if(m)m.style.display='none'}
  if(nights.contentWindow.beginNights)nights.contentWindow.beginNights()
  nights.focus()
 }
