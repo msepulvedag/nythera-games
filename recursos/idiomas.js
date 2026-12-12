@@ -16,6 +16,20 @@ Vista interactiva|Vista interativa|Interactive view
 El estudio|O estúdio|The studio
 Mis juegos|Meus jogos|My games
 Hablar con Nyx|Falar com Nyx|Talk to Nyx
+Shh… estoy en medio de un nivel. Vuelve cuando caiga la noche.|Shh… estou no meio de uma fase. Volte quando a noite cair.|Shh… I’m in the middle of a level. Come back when night falls.
+Ahora no, mortal. Los píxeles no se alinean solos.|Agora não, mortal. Os pixels não se alinham sozinhos.|Not now, mortal. Pixels don’t align themselves.
+Estoy ocupada. Hasta las diosas tenemos fechas de entrega.|Estou ocupada. Até as deusas têm prazos de entrega.|I’m busy. Even goddesses have deadlines.
+Un momento. Estoy corrigiendo un detalle de apenas un píxel.|Um momento. Estou corrigindo um detalhe de apenas um pixel.|One moment. I’m fixing a detail that’s barely a pixel wide.
+Shh. Estoy en el mejor capítulo.|Shh. Estou no melhor capítulo.|Shh. I’m at the best chapter.
+Mmm… sí, sí, luego. El libro y yo estamos en algo importante.|Hmm… sim, sim, depois. O livro e eu estamos em algo importante.|Mmm… yes, yes, later. The book and I are in the middle of something important.
+No me interrumpas, mortal. Aún me quedan tres páginas.|Não me interrompa, mortal. Ainda faltam três páginas.|Don’t interrupt me, mortal. I still have three pages left.
+Déjame leer. Vuelve cuando haya luna.|Deixe-me ler. Volte quando houver lua.|Let me read. Come back when the moon is out.
+Nyx salió. Dejó la habitación a tu cuidado. No toques nada importante.|Nyx saiu. Deixou o quarto aos seus cuidados. Não toque em nada importante.|Nyx stepped out. She left the room in your care. Don’t touch anything important.
+No hay nadie. Nyx volverá cuando anochezca.|Não há ninguém. Nyx volta quando anoitecer.|Nobody’s here. Nyx will be back when night falls.
+Nyx no está. Seguro anda persiguiendo estrellas.|Nyx não está. Deve estar perseguindo estrelas.|Nyx isn’t here. She’s probably chasing stars.
+Nyx todavía no ha vuelto. Dejó la lámpara encendida por si acaso.|Nyx ainda não voltou. Deixou o abajur aceso, por via das dúvidas.|Nyx hasn’t come back yet. She left the lamp on, just in case.
+No hay nadie. Nyx anda por el cielo y volverá pronto.|Não há ninguém. Nyx está pelo céu e volta logo.|Nobody’s here. Nyx is out in the sky and will be back soon.
+Nyx no está. La cama sigue vacía y la luna monta guardia.|Nyx não está. A cama continua vazia e a lua faz guarda.|Nyx isn’t here. The bed is still empty and the moon stands guard.
 Contacto|Contato|Contact
 Iniciando Nythera OS|Iniciando o Nythera OS|Starting Nythera OS
 Carta sellada|Carta lacrada|Sealed letter
