@@ -192,11 +192,9 @@ main.focus :is(.spot,header){opacity:0}header,.spot{transition:opacity .22s}#vie
 @media(max-aspect-ratio:1/1){
 .transit{object-fit:cover}
 body:has(#osview:not([hidden])) #view{visibility:hidden}
-#osview{inset:auto;left:-42vw;top:calc(50dvh - 43vw);width:184vw;height:auto;max-height:none;margin:0}
-#osview .quit{position:fixed;left:12px;top:12px}
-#osview:before,#osview:after{content:'';position:absolute;left:0;right:0;height:16%;pointer-events:none;z-index:1}
-#osview:before{top:0;background:linear-gradient(#090512,transparent)}
-#osview:after{bottom:0;background:linear-gradient(transparent,#090512)}
+#osview{inset:auto;left:calc(50vw - max(50vw,23.34dvh));top:calc(50dvh - max(107.15vw,50dvh));width:max(100vw,46.68dvh);height:auto;aspect-ratio:1008/2160;max-height:none;margin:0;background:url(recursos/monitor-vertical.webp) center/100% 100% no-repeat}
+#osview .quit{position:fixed;left:calc(12px + max(0vw,23.34dvh - 50vw));top:calc(12px + max(0dvh,107.15vw - 50dvh))}
+#displayOS{left:5.759%;top:33.245%;width:91.091%;height:21.716%}
 #panel.inMonitor{background:#0d0615;inset:0;aspect-ratio:auto;width:auto;height:auto;max-height:none;margin:0;pointer-events:auto}
 #panel.inMonitor #bar{display:flex!important;position:static;background:#1b0d27;border-radius:0;padding:5px 12px}
 .inMonitor #bar b{display:block}
@@ -660,6 +658,18 @@ let serial=0
 const glass=document.createElement('div')
 glass.className='glass';panel.append(glass);glass.append(frame,still)
 const deskStill=new Image();deskStill.src='recursos/monitor-color.webp'
+// En vertical, al llegar al monitor el vídeo se aleja hasta calzar con la imagen vertical del escritorio (recursos/monitor-vertical)
+function deskFit(v,t){
+ const st=v.style
+ if(innerWidth>=innerHeight){st.transform=st.clipPath=st.left=st.right=st.width=st.objectFit='';return}
+ const e=smooth(1.9,3.5,t)
+ if(e<=0){st.transform=st.clipPath=st.left=st.right=st.width=st.objectFit='';return}
+ const Wc=innerHeight*16/9,s=1008*Math.max(innerWidth/1008,innerHeight/2160)/(1150/1920*Wc),sc=1+(s-1)*e
+ const px=(945-960)/1920*Wc,py=(595-540)/1080*innerHeight
+ st.left=(innerWidth-Wc)/2+'px';st.right='auto';st.width=Wc+'px';st.objectFit='fill'
+ st.transform='translate('+(-e*sc*px)+'px,'+(-e*sc*py)+'px) scale('+sc+')'
+ st.clipPath='inset('+10.185*e+'% '+20.83*e+'% 0 '+19.27*e+'%)'
+}
 function deskRide(to){
  if(motion)return
  const screenOS=$('#displayOS')
@@ -695,7 +705,7 @@ const id=++serial,go=$('#goDesk'),back=$('#backDesk'),v=to?go:back
  if(id!==serial||!motion)return
  const t=to?v.currentTime:4-v.currentTime
  {const elapsed=t,w=1-smooth(.55,2,elapsed);v.style.filter=w?'saturate('+(1+.24*w)+') hue-rotate('+(-5*w)+'deg) brightness('+(1-.04*w)+')':'none';v.style.opacity=smooth(0,0.7,elapsed);aim(v,v.currentTime,to?'goDesk':'backDesk',to)}
- osview.style.opacity=smooth(3.56,3.95,t)
+ osview.style.opacity=innerWidth<innerHeight?smooth(3.45,3.9,t):smooth(3.56,3.95,t);deskFit(v,t)
  requestAnimationFrame(paint)
  }
  v.onended=finish;v.onerror=finish
