@@ -91,7 +91,7 @@ function update(el){
  if(el.matches('a[href^="mailto:contacto"][href*="subject"]'))el.href='mailto:contacto@nythera.games?subject='+encodeURIComponent(['Una carta para Nyx','Uma carta para Nyx','A letter to Nyx'][codes.indexOf(lang)])
  el.childNodes.forEach(update)
 }
-const areas=['main','#object','dialog','#bar','#voicebar','#lines','#quit','#bootNyx','#panel iframe','#still'].map(s=>document.querySelector(s)).filter(Boolean)
+const areas=['main','#object','dialog','#bar','#voicebar','#lines','#quit','#bootNyx','#panel iframe','#still','#skip'].map(s=>document.querySelector(s)).filter(Boolean)
 const watch=new MutationObserver(events=>{for(let e of events)if(e.type==='childList')e.addedNodes.forEach(update);else update(e.target)})
 const hints=document.querySelector('#guide')
 function hintTitle(){hints.title=translate(hints.getAttribute('aria-pressed')==='true'?'Ocultar pistas':'Mostrar pistas')}
