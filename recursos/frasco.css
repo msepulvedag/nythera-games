@@ -1,0 +1,31 @@
+.jarGlass,.jarCap{display:block;position:absolute;pointer-events:none;width:100%;height:100%;inset:0;user-select:none}
+.jarCap{top:-6%;left:5%;width:90%;height:auto;transition:transform .65s cubic-bezier(.4,0,.18,1);transform-origin:50% 55%}
+#nightJar{position:absolute;left:40.25%;top:49.05%;width:4.8%;height:11.15%;pointer-events:none;transition:opacity .28s}
+.riding #nightJar{opacity:0}
+#nightJar .bug{position:absolute;width:39%;aspect-ratio:1;animation:driftBug 4s ease-in-out infinite alternate}
+#nightJar .bug:nth-child(3){left:17%;top:24%}
+#nightJar .bug:nth-child(4){left:46%;top:37%;animation-delay:-2s}
+#nightJar .bug:nth-child(5){left:15%;top:53%;animation-delay:-3.4s}
+.bug img,.fly img{width:100%;height:100%;display:block;pointer-events:none;user-select:none;animation:wing .21s ease-in-out infinite alternate,shineBug 2.6s ease-in-out infinite alternate}
+.bug:nth-child(even) img,.fly:nth-child(odd) img{animation-delay:-.12s,-1.6s}
+@keyframes wing{from{transform:scaleX(.71)}to{transform:scaleX(1)}}
+@keyframes shineBug{from{filter:drop-shadow(0 0 .09em #ff9938) brightness(.93)}to{filter:drop-shadow(0 0 .16em #ffb535) drop-shadow(0 0 .22em #ff8427b0) brightness(1.35)}}
+@keyframes driftBug{from{transform:translate(-10%,-12%) rotate(-21deg)}to{transform:translate(14%,14%) rotate(24deg)}}
+#stage:has(.nightField){width:100%;height:100dvh;max-height:none;overflow:hidden;transform:none}
+.nightField{position:absolute;inset:0;overflow:hidden;background:radial-gradient(ellipse at 50% 52%,#33142c88,#0904189c)}
+.nightField .jar{position:absolute;left:50%;top:50%;height:min(51dvh,81vw);aspect-ratio:1065/1477;transform:translate(-50%,-50%);filter:drop-shadow(0 12px 20px #080315a1);transition:transform .7s cubic-bezier(.21,.74,.28,1)}
+#object:not(.active) .jar{transform:translate(-50%,-50%) scale(.4)}
+.nightField.open .jarCap{transform:translate(85%,340%) rotate(12deg)}
+.nightField .jarLabel{position:absolute;top:10%;left:10%;right:10%;pointer-events:none}
+.nightField .jarFoot{position:absolute;bottom:5%;left:0;right:0;pointer-events:none}
+#object .nightField p{margin:.45em auto;max-width:min(85vw,36em)}
+#object .nightField button.pill{pointer-events:auto}
+#object .nightField button:disabled{pointer-events:none}
+.nightField .jarSwitch{position:absolute;inset:0;width:100%;height:100%;border-radius:35%}
+.nightField .fly{position:absolute;left:0;top:0;display:grid;place-items:center;width:var(--size);height:var(--size);font-size:var(--size);padding:0;will-change:transform;touch-action:manipulation;border-radius:50%;cursor:pointer}
+.nightField .fly:enabled:hover img{filter:brightness(1.55)}
+.nightField .fly:focus-visible{outline:2px solid #ffe9ab}
+.nightField .fly:disabled{cursor:default}
+#object .nightField .pill[hidden]{display:none}
+@media(max-height:520px){.nightField .jarLabel{top:3%}.nightField .jarLabel small{display:none}#object .nightField h2{font-size:19px}.nightField .jarFoot{bottom:2%}#object .nightField p{font-size:14px;display:inline-block}#object .nightField button.pill{padding:6px 10px}}
+@media(prefers-reduced-motion:reduce){.bug,.bug img,.fly img,.jar,.jarCap{animation:none!important;transition:none!important}}

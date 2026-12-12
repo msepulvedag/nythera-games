@@ -1,0 +1,32 @@
+#stage:has(.toy){overflow:visible}
+.toy{width:min(76vw,52dvh,510px);aspect-ratio:1;margin:auto;position:relative;isolation:isolate;touch-action:manipulation}
+.toy .plush,.toy .ice,.toy .knit,.toy .mallet,.toy .shard{position:absolute;pointer-events:none;background-size:contain;background-position:center;background-repeat:no-repeat}
+.plush{inset:0;background-image:url(peluche.webp);background-size:200% 200%!important;filter:drop-shadow(0 15px 14px #0a0219aa);transform-origin:50% 95%}
+.toy .plush{background-position:left top}
+.toy[data-pose=joy] .plush{background-position:right top}
+.toy[data-pose=mad] .plush{background-position:left bottom}
+.toy:is([data-pose=cold],[data-pose=frozen]) .plush{background-position:right bottom}
+.toy .knit,.toy .mallet{background-image:url(bufanda-martillo.webp);background-size:200% 100%;width:58%;aspect-ratio:1;left:22%;top:30%;background-position:left center;opacity:0}
+.toy:is([data-pose=cold],[data-pose=frozen]) .knit{opacity:1;transform:translate(-57%,65%) rotate(-26deg) scale(.73);z-index:4}
+.toy .ice,.toy .shard{inset:-4%;background-image:url(congelado.webp);z-index:2}
+.toy .ice{display:none}
+.toy[data-pose=frozen] .ice{display:block;filter:drop-shadow(0 0 24px #88ddff69)}
+.toy[data-pose=frozen] .plush{visibility:hidden}
+.toy .mallet{background-position:right center;z-index:6;width:24%;top:15%;left:86%;transform-origin:75% 85%}
+.toy[data-pose=frozen] .mallet{opacity:1}
+.toy button{position:absolute;padding:0;z-index:3;border-radius:40%}
+.toy button:focus-visible{outline:2px dashed #ffdfa4;outline-offset:3px}
+.toy .face{left:24%;top:7%;width:56%;height:40%}
+.toy .belly{left:24%;top:57%;width:52%;height:30%}
+.toy .footL,.toy .footR{left:17%;top:82%;width:20%;height:16%}
+.toy .footR{left:51%}
+.toy .scarf{left:21%;top:44%;width:63%;height:19%;border-radius:30%}
+.toy .scarf:after{content:'';position:absolute;left:50%;width:23%;top:88%;height:82%}
+.toy .hitIce{inset:0;width:100%;height:100%;border-radius:18%;cursor:none;z-index:5}
+.toy .fracture{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3;filter:drop-shadow(1px 2px 1px #235082)}
+.toy .fracture path{opacity:0}
+.toy[data-hits="1"] .fracture path:first-child,.toy[data-hits="2"] .fracture path{opacity:1}
+@media(max-height:490px){#object #stage:has(.toy) h2{margin:0;font-size:20px}#object #stage:has(.toy) p{margin:4px auto;font-size:15px}#stage:has(.toy) small{display:none}.toy{width:49dvh}}
+.toy .ice{display:block;visibility:hidden}
+.toy[data-pose=frozen] .ice{visibility:visible}
+.toy button.hitIce:focus:not(:focus-visible){outline:none}
