@@ -259,10 +259,9 @@ main.focus :is(.spot,header){opacity:0}header,.spot{transition:opacity .22s}#vie
 @media(max-aspect-ratio:1/1){
 .transit{object-fit:cover}
 body:has(#osview:not([hidden])) #view{visibility:hidden}
-#osview{inset:auto;left:-38vw;top:calc(50dvh - 41vw);width:176vw;height:auto;max-height:none;margin:0}
-#osview{background:none}
-#osview:before{content:'';position:absolute;left:38vw;top:calc(41vw - 50dvh);width:100vw;height:100dvh;background:var(--mon) center/cover;filter:blur(16px) brightness(.62);transform:scale(1.2);z-index:-1}
-#osview:after{content:'';position:absolute;inset:0;background:var(--mon) center/100% 100% no-repeat;z-index:-1;pointer-events:none;-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
+/* El monitor vertical se muestra completo (imagen vertical entera, sin desenfoque ni fundidos): cubre la pantalla y la de Nythera OS calza en su monitor */
+html #osview{--W:max(100vw,calc(100dvh*.46667));inset:auto;left:calc(50vw - var(--W)/2);top:calc(50dvh - var(--W)*1.0714286);width:var(--W);height:auto;aspect-ratio:1008/2160;max-height:none;margin:0;background:var(--monv) center/100% 100% no-repeat}
+#osview #displayOS{left:5.759%;top:33.245%;width:91.091%;height:21.716%}
 #osview .quit{position:fixed;left:12px;top:12px}
 #panel.inMonitor{background:#0d0615;inset:0;aspect-ratio:auto;width:auto;height:auto;max-height:none;margin:0;pointer-events:auto}
 #panel.inMonitor #bar{display:flex!important;position:static;background:#1b0d27;border-radius:0;padding:5px 12px}
@@ -291,14 +290,14 @@ body:has(#osview:not([hidden])) #view{visibility:hidden}
 }
 
 /* Escenas por hora: fondo de la habitación, escritorio y pantalla de Nythera OS */
-:root{--mon:url(recursos/monitor-color.webp);--os:url(recursos/nythera-os-escritorio.webp)}
+:root{--mon:url(recursos/monitor-color.webp);--monv:url(recursos/monitor-vertical.webp);--os:url(recursos/nythera-os-escritorio.webp)}
 html[data-escena=amanecer] main{background-image:url(recursos/escena-amanecer.webp)}
 html[data-escena=dia] main{background-image:url(recursos/escena-dia.webp)}
 html[data-escena=atardecer] main{background-image:url(recursos/escena-atardecer.webp)}
 html[data-escena=madrugada] main{background-image:url(recursos/escena-madrugada.webp)}
-html[data-escena=amanecer]{--mon:url(recursos/monitor-amanecer.webp);--os:url(recursos/os-amanecer.webp)}
-html[data-escena=dia]{--mon:url(recursos/monitor-dia.webp);--os:url(recursos/os-dia.webp)}
-html[data-escena=atardecer]{--mon:url(recursos/monitor-atardecer.webp);--os:url(recursos/os-atardecer.webp)}
+html[data-escena=amanecer]{--mon:url(recursos/monitor-amanecer.webp);--monv:url(recursos/monitor-vertical-amanecer.webp);--os:url(recursos/os-amanecer.webp)}
+html[data-escena=dia]{--mon:url(recursos/monitor-dia.webp);--monv:url(recursos/monitor-vertical-dia.webp);--os:url(recursos/os-dia.webp)}
+html[data-escena=atardecer]{--mon:url(recursos/monitor-atardecer.webp);--monv:url(recursos/monitor-vertical-atardecer.webp);--os:url(recursos/os-atardecer.webp)}
 #logo{display:block;width:11.5cqw;height:auto;filter:drop-shadow(0 2px 7px rgba(0,0,0,.35))}
 html[data-escena=dia] #logo{filter:drop-shadow(0 0 3px rgba(255,255,255,.95)) drop-shadow(0 0 10px rgba(255,255,255,.65))}
 html:not([data-escena=noche]) #light,html:not([data-escena=noche]) #book{display:none}
