@@ -22,6 +22,7 @@ small{margin-left:.5rem}
 figure{margin:0;display:grid;place-items:center;height:138px;border-radius:12px;background:radial-gradient(ellipse,#783245,#300f25)}
 .luciernagas figure{background:radial-gradient(ellipse,#18644b,#041c29)}
 .glaciko figure{background:radial-gradient(ellipse,#3078ae,#132748)}
+.lomaria figure{background:radial-gradient(ellipse,#5a3a90,#1b1033)}
 img{width:88%;height:116px;object-fit:contain}
 article h2{margin:1.1rem 0}
 a[target]{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 1rem;border-radius:12px;border:1px solid #d7abe645;color:#ffeedb;text-decoration:none;font-size:16px}
