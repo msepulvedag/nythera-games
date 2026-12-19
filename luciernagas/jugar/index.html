@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <base href="/luciernagas/jugar/">
+  <meta charset="UTF-8">
+  <!-- Sin esto el teléfono dibuja a 980 px: Flutter embebido no lo agrega. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Luciérnagas: juega en el navegador · Nythera Games</title>
+  <meta name="description" content="Juega en el navegador la primera escena de Luciérnagas: une todas las luciérnagas con un solo trazo. 10 niveles gratis.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="icono.png">
+  <style>
+    html, body { margin: 0; height: 100%; background: #000; }
+    /* El juego es vertical: en pantallas anchas va centrado, como en tablet. */
+    #juego { height: 100vh; height: 100dvh; width: min(100vw, 75vh); width: min(100vw, 75dvh); margin: 0 auto; }
+    #splash { position: fixed; inset: 0; margin: auto; width: min(70vw, 420px); }
+    /* Acostado en un teléfono el tablero no cabe. */
+    #girar { display: none; position: fixed; inset: 0; z-index: 9; place-content: center; text-align: center; background: #0a1730; color: #fff; font: bold 20px/2 system-ui, sans-serif; }
+    @media (orientation: landscape) and (max-height: 500px) { #girar { display: grid; } }
+  </style>
+  <script src="assets/packages/flutter_soloud/web/libflutter_soloud_plugin.js" defer></script>
+  <script src="assets/packages/flutter_soloud/web/init_soloud.js" defer></script>
+</head>
+<body>
+  <div id="juego"></div>
+  <div id="girar">Gira tu teléfono<br><span lang="en">Rotate your phone</span></div>
+  <img id="splash" src="assets/assets/brand/nythera.png" alt="Nythera Games">
+  <noscript style="color:#fff">Luciérnagas necesita JavaScript.</noscript>
+  <script>
+    addEventListener('flutter-first-frame', () => document.getElementById('splash').remove());
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
