@@ -7,7 +7,7 @@ main{height:100dvh;position:relative;overflow:hidden;isolation:isolate;backgroun
 .playing:after{position:absolute;content:"";inset:0;background:linear-gradient(90deg,transparent 47%,#10051aab 61%,#0d0616ee);pointer-events:none}
 #apps,#screen{position:absolute;inset:2.8% 35.75% 2.8% 35.65%;border-radius:3.3cqw;overflow:hidden}
 #apps button{position:absolute;width:43%;height:23%;border-radius:23%;top:20.3%;left:5.1%}#apps button:nth-child(even){left:53%}#apps button:nth-child(n+3){top:49%}#apps button:hover,#apps button:focus-visible{box-shadow:0 0 1cqw #ffe2aa;outline-offset:-2px}
-#apps button:last-of-type{background:#1d0e294f;backdrop-filter:saturate(.6) brightness(.82)}
+#apps button:last-of-type{background:url(/recursos/img/lomaria-icono.png) center/cover}
 #apps span{position:absolute;bottom:7%;left:7%;width:86%;background:#1b0e21ed;color:#ffe4ac;border-radius:2cqw;font:600 1.08cqw/1.8 system-ui;box-shadow:0 0 0 1px #e6b86370}
 #apps:before{content:"";position:absolute;left:55%;width:41%;top:76.9%;height:5.5%;background:linear-gradient(120deg,#17061e,#17071c);border-radius:3cqw}
 aside{position:absolute;z-index:2;left:59%;width:36%;max-width:560px;top:50%;transform:translateY(-50%);text-align:center;text-shadow:0 2px 12px #15051d}#logo{width:90%;height:23vh;object-fit:contain}aside p{font-size:clamp(17px,1.8vw,30px);line-height:1.4;margin:1.5em auto;max-width:22em;text-wrap:balance}
@@ -40,7 +40,7 @@ header{width:94%;margin-top:4%;display:flex;align-items:center;justify-content:s
 #stores a+a img{height:calc(var(--bh)*1.305)!important;margin:0!important}
 #stores a:focus-visible{outline-offset:3px!important}
 </style>
-<main><div class="scene"><div id="apps"><button aria-label="Cinemiau"></button><button aria-label="Luciérnagas"></button><button aria-label="Glaciko"></button><button aria-label="Lomaria, próximamente"><span>Próximamente</span></button></div>
+<main><div class="scene"><div id="apps"><button aria-label="Cinemiau"></button><button aria-label="Luciérnagas"></button><button aria-label="Glaciko"></button><button aria-label="Lomaria"></button></div>
 <section id="screen" hidden><header><button id="back">‹ Mis juegos</button><button id="reset" aria-label="Reiniciar nivel">↻</button></header><div id="level"></div><div id="guide" aria-live="polite"></div><div id="area"></div></section></div>
 <aside hidden><img id="logo" alt=""><p></p><div id="stores"></div></aside></main>
 <script>(function dartProgram(){function copyProperties(a,b){var t=Object.keys(a)
@@ -4758,7 +4758,7 @@ const data=[
 ['Cinemiau','/recursos/img/615917b8c030.webp','/recursos/img/a55bce0e0844.webp','Ordena las piedras por color y descubre pósters de películas protagonizadas por gatos.','6833610356','Ensayo 1 · La estrella'],
 ['Luciérnagas','/recursos/img/3d36bce64774.webp','/recursos/img/1f9a2163ffcb.webp','Une las luciérnagas del bosque con un solo trazo, sin pasar dos veces por la misma luz.','6837984468','Nivel 1 · La última luz'],
 ['Glaciko','/recursos/img/3343d28925b3.webp','/recursos/img/6d2d485b4022.webp','Completa líneas de nieve para romper el hielo y liberar a los animales polares.','6843511350','Nivel 1 · Primer rescate'],
-['Lomaria','/recursos/img/2241bfb624d7.webp','/recursos/img/8a27bc27c296.webp','Ordena los libros del estante para revelar la ilustración escondida en sus lomos.',null,'Nivel 1 · El estante']]
+['Lomaria','/recursos/img/2241bfb624d7.webp','/recursos/img/8a27bc27c296.webp','Ordena los libros del estante para revelar la ilustración escondida en sus lomos.','6846919160','Nivel 1 · El estante']]
 let current=-1,state,slot=0,drag=false,pieceDrag=false
 const run=(action='read',i=0)=>JSON.parse(playNyx(current,action,i,slot))
 function enter(n){
