@@ -45,7 +45,7 @@ Dejé esta carta aquí hace tres lunas. Quería saber si alguien se detendría a
 Ya que estás aquí, cuéntame algo. ¿Qué juego te ha hecho decir «una partida más» cuando ya amanecía?|Já que está aqui, me conte uma coisa. Que jogo fez você dizer “só mais uma partida” quando o dia já estava amanhecendo?|Since you’re here, tell me something. What game had you saying “just one more round” as the sun came up?
 Prometo no contárselo a Hipnos. A Mauricio, en cambio, puede que le dé ideas.|Prometo não contar a Hipnos. Mas talvez isso dê algumas ideias ao Mauricio.|I promise I won’t tell Hypnos. Mauricio, though… it might give him ideas.
 Con cariño, Nyx ☾|Com carinho, Nyx ☾|With love, Nyx ☾
-Lomaria · Próximamente|Lomaria · Em breve|Lomaria · Coming soon
+Lomaria · En App Store|Lomaria · Na App Store|Lomaria · On the App Store
 El libro del estante|O livro da estante|The book on the shelf
 Pasar página|Virar a página|Turn the page
 Pasar página →|Virar a página →|Turn the page →
