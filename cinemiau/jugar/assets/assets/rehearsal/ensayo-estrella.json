@@ -1,0 +1,23 @@
+{
+ "format": "lumen.pixelart.v2",
+ "id": "ensayo-estrella",
+ "name": "Ensayo 1: La estrella",
+ "width": 8,
+ "height": 8,
+ "palette": [
+  "ff1b1f4b",
+  "fff6c945",
+  "ff5a3a8c",
+  "ffd94a4a"
+ ],
+ "rows": [
+  "00011000",
+  "00111100",
+  "11111111",
+  "01133110",
+  "22133122",
+  "22111122",
+  "21122112",
+  "22222222"
+ ]
+}

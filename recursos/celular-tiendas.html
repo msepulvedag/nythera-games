@@ -4762,7 +4762,7 @@ const data=[
 ['Lomaria','/recursos/img/2241bfb624d7.webp','/recursos/img/8a27bc27c296.webp','Ordena los libros del estante para revelar la ilustración escondida en sus lomos.','6846919160','Nivel 1 · El estante']]
 let current=-1,state,slot=0,drag=false,pieceDrag=false
 // Juegos completos: su versión web se abre dentro del celular (índice de data).
-const WEB={1:'/luciernagas/jugar/',2:'/glaciko/jugar/'}
+const WEB={0:'/cinemiau/jugar/',1:'/luciernagas/jugar/',2:'/glaciko/jugar/'}
 function web(n){
  game.querySelector('.juego')?.remove();game.classList.toggle('web',!!WEB[n])
  if(!WEB[n])return

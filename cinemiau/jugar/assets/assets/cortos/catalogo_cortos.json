@@ -1,0 +1,95 @@
+{
+  "format": "cinemiau.cortos.v1",
+  "status": "aprobado_ocr_y_certificacion",
+  "cortos": [
+    {
+      "id": "corto-claqueta",
+      "titulo": "La primera toma",
+      "width": 12,
+      "height": 14,
+      "colors": 4,
+      "objeto": "a thick black clapperboard with a broad ivory hinged bar, no markings",
+      "color_roles": "teal upper background, yellow lower background, black board, ivory clapper",
+      "number": 3,
+      "approved": true
+    },
+    {
+      "id": "corto-palomitas",
+      "titulo": "Palomitas de estreno",
+      "width": 14,
+      "height": 16,
+      "colors": 4,
+      "objeto": "a broad red popcorn bucket filled with one huge ivory popcorn cloud",
+      "color_roles": "teal upper background, yellow lower background, red bucket, ivory popcorn",
+      "number": 4,
+      "approved": true
+    },
+    {
+      "id": "corto-entrada",
+      "titulo": "Entrada de cine",
+      "width": 16,
+      "height": 18,
+      "colors": 5,
+      "objeto": "a wide red cinema ticket with large round notches and a broad ivory center panel, no markings",
+      "color_roles": "blue upper background, yellow lower background, red ticket, ivory panel, black broad ticket stub",
+      "number": 5,
+      "approved": true
+    },
+    {
+      "id": "corto-butaca",
+      "titulo": "Butaca de terciopelo",
+      "width": 16,
+      "height": 20,
+      "colors": 6,
+      "objeto": "a single chunky red cinema armchair with broad ivory armrests and black base",
+      "color_roles": "teal upper background, yellow lower background, red upholstery, ivory armrests, black base",
+      "number": 6,
+      "approved": true,
+      "curve_note": "Seis regiones conservadas por el conversor; curva no decreciente 4/4/5/6/6/6/7/7."
+    },
+    {
+      "id": "corto-rollo",
+      "titulo": "Rueda de historias",
+      "width": 18,
+      "height": 23,
+      "colors": 6,
+      "objeto": "a huge golden film reel with three broad black circular openings and a thick red film strip with ivory frames",
+      "color_roles": "blue upper background, green lower background, gold reel, black holes, red strip, ivory frames",
+      "number": 7,
+      "approved": true
+    },
+    {
+      "id": "corto-camara",
+      "titulo": "Cámara en acción",
+      "width": 20,
+      "height": 24,
+      "colors": 6,
+      "objeto": "a chunky red movie camera with two huge ivory circular reels, broad black lens and golden tripod",
+      "color_roles": "blue upper background, green lower background, red body, ivory reels, black lens, golden tripod",
+      "number": 8,
+      "approved": true
+    },
+    {
+      "id": "corto-gafas",
+      "titulo": "Mirada en tres dimensiones",
+      "width": 22,
+      "height": 25,
+      "colors": 7,
+      "objeto": "a huge golden cat head wearing chunky 3D glasses with one broad red lens and one broad blue lens in an ivory frame, black ears",
+      "color_roles": "teal upper background, violet lower background, gold cat, ivory frame, red lens, blue lens, black ears",
+      "number": 9,
+      "approved": true
+    },
+    {
+      "id": "corto-taquilla",
+      "titulo": "La taquilla felina",
+      "width": 22,
+      "height": 26,
+      "colors": 7,
+      "objeto": "a chunky red cinema ticket booth with a huge golden cat head in a broad black window and ivory counter, broad blue canopy",
+      "color_roles": "teal upper background, violet lower background, red booth, gold cat, black window, ivory counter, blue canopy",
+      "number": 10,
+      "approved": true
+    }
+  ]
+}
