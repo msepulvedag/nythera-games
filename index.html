@@ -39,7 +39,7 @@ const MON={noche:'recursos/monitor-color.webp',madrugada:'recursos/monitor-color
 const OSI={noche:'recursos/nythera-os-escritorio.webp',madrugada:'recursos/nythera-os-escritorio.webp',amanecer:'recursos/os-amanecer.webp',dia:'recursos/os-dia.webp',atardecer:'recursos/os-atardecer.webp'}
 const LOGO={dia:'recursos/logo-h-negro.webp'}
 const decodificar=[ESC[ESCENA],LOGO[ESCENA]||'recursos/logo-h-blanco.webp',MON[ESCENA],OSI[ESCENA],'recursos/celular-frontal.webp']
-const resto=['recursos/celular-manos.html?v=1912','recursos/celular-tiendas.html?v=1912','recursos/nythera-os-estudio.webp','recursos/celular-oficial.webp','recursos/frasco.webp','recursos/tapa.webp','recursos/luciernaga.webp','recursos/peluche.webp','recursos/congelado.webp','recursos/bufanda-martillo.webp',
+const resto=['recursos/celular-manos.html?v=1913a','recursos/celular-tiendas.html?v=1913a','recursos/nythera-os-estudio.webp','recursos/celular-oficial.webp','recursos/frasco.webp','recursos/tapa.webp','recursos/luciernaga.webp','recursos/peluche.webp','recursos/congelado.webp','recursos/bufanda-martillo.webp',
  ...(noche?['recursos/escucha-v3-fin.webp','recursos/nyx-dialogo.webp','recursos/nyx-parpados.webp','recursos/nyx-gestos.jpg','recursos/nyx.webp','recursos/nyx-saludo.mp3','recursos/nyx-1.mp3','recursos/nyx-2.mp3','recursos/nyx-3.mp3','recursos/nyx-4.mp3','recursos/nyx-5.mp3']:[]),
  ...["/recursos/img/04e0080df289.webp", "/recursos/img/088515dfae06.webp", "/recursos/img/1f9a2163ffcb.webp", "/recursos/img/2241bfb624d7.webp", "/recursos/img/25c7a7490615.webp", "/recursos/img/26f319c2440b.webp", "/recursos/img/3343d28925b3.webp", "/recursos/img/34d5f8b5b56e.webp", "/recursos/img/3abe2165685a.webp", "/recursos/img/3d36bce64774.webp", "/recursos/img/40a7941bf3f7.webp", "/recursos/img/40da11a64530.webp", "/recursos/img/4378afffe812.webp", "/recursos/img/56afece3d78e.webp", "/recursos/img/5fe8535183a1.webp", "/recursos/img/615917b8c030.webp", "/recursos/img/6bc4d24f2e8b.webp", "/recursos/img/6ce5390506d8.webp", "/recursos/img/6d2d485b4022.webp", "/recursos/img/7c293731c568.webp", "/recursos/img/7d16dd48b792.webp", "/recursos/img/7e0fc9d89815.webp", "/recursos/img/82db7ec98488.webp", "/recursos/img/8a27bc27c296.webp", "/recursos/img/8e70a803baef.webp", "/recursos/img/9116488cb482.svg", "/recursos/img/935dc44db338.webp", "/recursos/img/993ba5db2fe0.webp", "/recursos/img/a55bce0e0844.webp", "/recursos/img/ae675f20771f.webp", "/recursos/img/bb34bd7446a5.webp", "/recursos/img/bd958f0edaa0.svg", "/recursos/img/c403868151b9.webp", "/recursos/img/c8bbd20844d5.webp", "/recursos/img/d19eae6b1aa5.webp", "/recursos/img/d39a88737551.webp", "/recursos/img/de485b7377c1.webp", "/recursos/img/de8d8155e77f.webp", "/recursos/img/e34678407af4.webp", "/recursos/img/e484bccd5037.webp", "/recursos/img/e5eed949f507.webp", "/recursos/img/ea81b53dbf3d.webp", "/recursos/img/ebaf04538387.webp", "/recursos/img/ed8141a52d05.webp", "/recursos/img/ee838230c407.webp", "/recursos/img/efda6bd1c076.webp", "/recursos/img/f943461140a1.webp", "/recursos/img/fb058525dd77.webp"]]
 const cola=[...new Set([...decodificar,...resto])],total=cola.length+1,guarda=[]
@@ -337,7 +337,7 @@ html:not([data-escena=noche]) #light,html:not([data-escena=noche]) #book{display
 <script>
 const q=s=>document.querySelector(s),main=q('main'),box=q('dialog'),frame=q('iframe'),panel=q('#panel'),still=q('#still')
 const destinations={
- phone:['Mis juegos','recursos/celular-tiendas.html?v=1912'],music:['Nythera Nights','recursos/nythera-nights.html'],mail:['Contacto','recursos/nythera-os-contacto.html'],study:['El estudio','recursos/nythera-os-estudio.webp'],cine:['Cinemiau','recursos/celular-tiendas.html?v=1912#cine'],luz:['Luciérnagas','recursos/celular-tiendas.html?v=1912#luz'],hielo:['Glaciko','recursos/celular-tiendas.html?v=1912#hielo'],libro:['Lomaria','recursos/celular-tiendas.html?v=1912#libro'],os:['Nythera OS','recursos/nythera-os.html'],nyx:['Hablar con Nyx']}
+ phone:['Mis juegos','recursos/celular-tiendas.html?v=1913a'],music:['Nythera Nights','recursos/nythera-nights.html'],mail:['Contacto','recursos/nythera-os-contacto.html'],study:['El estudio','recursos/nythera-os-estudio.webp'],cine:['Cinemiau','recursos/celular-tiendas.html?v=1913a#cine'],luz:['Luciérnagas','recursos/celular-tiendas.html?v=1913a#luz'],hielo:['Glaciko','recursos/celular-tiendas.html?v=1913a#hielo'],libro:['Lomaria','recursos/celular-tiendas.html?v=1913a#libro'],os:['Nythera OS','recursos/nythera-os.html'],nyx:['Hablar con Nyx']}
 for(const name of ['juegos','arte','secretos','notas','papelera'])destinations[name]=[name.charAt(0).toUpperCase()+name.slice(1),'recursos/nythera-os-'+name+'.html']
 destinations.contacto=['Contacto','recursos/nythera-os-contacto.html'];let previous=null
 function leave(){if(route)return travel(route,0);frame.removeAttribute('srcdoc');frame.src='about:blank';panel.hidden=true;previous?.focus({preventScroll:true})}
@@ -773,7 +773,7 @@ function deskRide(to){
 function phoneRide(to){
  if(motion)return
  serial++
- if(to){frame.removeAttribute('srcdoc');frame.src='recursos/celular-manos.html?v=1912';main.inert=true;route='phone';panel.classList.add('phoneMode');show('phone',false,true)}
+ if(to){frame.removeAttribute('srcdoc');frame.src='recursos/celular-manos.html?v=1913a';main.inert=true;route='phone';panel.classList.add('phoneMode');show('phone',false,true)}
  else{panel.hidden=true;panel.classList.remove('phoneMode');frame.src='about:blank';route='';main.inert=false;previous?.focus({preventScroll:true})}
 }
 window.addEventListener('message',e=>{if(e.source===frame.contentWindow&&e.data==='phone-home'&&route==='phone')leave()})
@@ -782,7 +782,7 @@ function travel(id,to=1){if(id==='phone')return phoneRide(to);if(id==='os')retur
  kind=id;target=to;lastTime=0
  if(motion)return
  if(to&&id==='phone'){
- frame.removeAttribute('srcdoc');frame.src='recursos/celular-tiendas.html?v=1912'
+ frame.removeAttribute('srcdoc');frame.src='recursos/celular-tiendas.html?v=1913a'
  }
  if(!to){panel.hidden=true;panel.classList.remove('phoneMode');osview.hidden=true;frame.removeAttribute('srcdoc');frame.src='about:blank'}
  view.classList.add('riding');main.inert=true;motion=true;progress=to?0:1
