@@ -4777,7 +4777,7 @@ function enter(n){
  $('main').classList.add('playing');home.hidden=true;game.hidden=info.hidden=false
  game.style.backgroundImage='url('+bg+')';$('#logo').src=src;$('#logo').alt=title;$('#level').textContent=heading
  $('aside p').textContent=desc
- $('#stores').innerHTML=id?'<a href="https://apps.apple.com/cl/app/id'+id+'" target="_blank" rel="noopener"><img alt="Descargar en App Store" src="/recursos/img/9116488cb482.svg"></a>'+(n<2?'<a href="https://play.google.com/store/apps/details?id=games.nythera.'+(n?'luciernagas':'cinemiau')+'" target="_blank" rel="noopener"><img class="google" alt="Descargar en Google Play" src="/recursos/img/bb34bd7446a5.webp"></a>':''):'<small>PRÓXIMAMENTE</small>'
+ $('#stores').innerHTML=id?'<a href="https://apps.apple.com/cl/app/id'+id+'" target="_blank" rel="noopener"><img alt="Descargar en App Store" src="/recursos/img/9116488cb482.svg"></a>'+(n<3?'<a href="https://play.google.com/store/apps/details?id=games.nythera.'+['cinemiau','luciernagas','glaciko'][n]+'" target="_blank" rel="noopener"><img class="google" alt="Descargar en Google Play" src="/recursos/img/bb34bd7446a5.webp"></a>':''):'<small>PRÓXIMAMENTE</small>'
  web(n);if(!WEB[n]){state=run('reset');render()}window.scrollTo(0,0)
 }
 function leave(){

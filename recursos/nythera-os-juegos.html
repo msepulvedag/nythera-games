@@ -24,7 +24,7 @@ const data=[["Cinemiau","/recursos/img/c8bbd20844d5.webp","/recursos/img/615917b
 function select(i){const [name,icon,logo,art,desc,id,color]=data[i]
 document.querySelectorAll('nav button').forEach((b,n)=>b.setAttribute('aria-pressed',i===n))
 q('#logo').src=logo;q('#logo').alt=name;q('#cover').src=art;q('p').textContent=desc;q('#feature').style.background='linear-gradient(120deg,'+color+',#110819)'
-q('#stores').innerHTML=id?'<a target="_blank" rel="noopener" href="https://apps.apple.com/cl/app/id'+id+'"><img src="/recursos/img/bd958f0edaa0.svg" alt="App Store"></a>'+(i<2?'<a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=games.nythera.'+(i?'luciernagas':'cinemiau')+'"><img src="/recursos/img/bb34bd7446a5.webp" alt="Google Play"></a>':''):'✦ Próximamente'}
+q('#stores').innerHTML=id?'<a target="_blank" rel="noopener" href="https://apps.apple.com/cl/app/id'+id+'"><img src="/recursos/img/bd958f0edaa0.svg" alt="App Store"></a>'+(i<3?'<a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=games.nythera.'+['cinemiau','luciernagas','glaciko'][i]+'"><img src="/recursos/img/bb34bd7446a5.webp" alt="Google Play"></a>':''):'✦ Próximamente'}
 data.forEach(([name,icon],i)=>{let b=document.createElement('button');b.innerHTML='<i></i>'+name;if(icon)b.firstChild.style.backgroundImage='url('+icon+')';b.onclick=()=>select(i);q('nav').append(b)})
 const controls=document.querySelectorAll('header button')
 function hide(){win.hidden=true;q('#open').focus()}
