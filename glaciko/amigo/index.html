@@ -1,0 +1,17 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Te invitan a jugar Glaciko</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#0b0616"><meta name="robots" content="noindex"><link rel="icon" type="image/png" href="/assets/img/favicon.png"><link rel="stylesheet" href="/legal/legal.css"></head><body><header><a class="brand" href="/" aria-label="Nythera Games, volver a la habitación"><img src="/legal/nythera-emblem.webp" alt="" width="46" height="44"><img src="/legal/nythera-wordmark.webp" alt="" width="132" height="30"></a><nav class="hnav"><a href="/legal/?lang=es">Privacidad y condiciones</a></nav></header><main class="doc"><div class="wrap">
+<div lang="es"><h1>Te invitan a jugar Glaciko</h1><p>Si ya tienes el juego, ábrelo para enviar la solicitud de amistad.</p><p><a class="abrir" hidden>Abrir en Glaciko</a></p><p>Si todavía no lo tienes, instálalo y vuelve a tocar el enlace.</p></div>
+<div lang="en" hidden><h1>You're invited to play Glaciko</h1><p>If you already have the game, open it to send the friend request.</p><p><a class="abrir" hidden>Open in Glaciko</a></p><p>If you don't have it yet, install it and tap the link again.</p></div>
+<div lang="pt" hidden><h1>Convite para jogar Glaciko</h1><p>Se você já tem o jogo, abra para enviar o pedido de amizade.</p><p><a class="abrir" hidden>Abrir no Glaciko</a></p><p>Se ainda não tem, instale e toque no link de novo.</p></div>
+<p><a href="https://apps.apple.com/app/id6843511350">App Store</a> · <a href="https://play.google.com/store/apps/details?id=games.nythera.glaciko">Google Play</a></p>
+</div></main><footer class="pie"><p>Juegos pequeños para noches tranquilas.</p><p><a href="mailto:contacto@nythera.games">contacto@nythera.games</a> · © 2026 Nythera Games · Santiago, Chile</p></footer>
+<script>
+// Muestra el idioma del teléfono y arma el botón con el código del enlace.
+const idioma = (navigator.language || 'es').slice(0, 2);
+const elegido = document.querySelector('div[lang="' + idioma + '"]') || document.querySelector('div[lang="en"]');
+document.querySelectorAll('div[lang]').forEach(d => d.hidden = d !== elegido);
+document.documentElement.lang = elegido.lang;
+const codigo = new URLSearchParams(location.search).get('i') || '';
+if (/^[A-Za-z0-9_]{3,32}$/.test(codigo)) {
+  document.querySelectorAll('.abrir').forEach(a => { a.href = 'glaciko://amigo?i=' + codigo; a.hidden = false; });
+}
+</script></body></html>
